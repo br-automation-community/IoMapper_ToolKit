@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9" WorkingVersion="4.12"?>
+<RuleSetOptions UsesUTCTime="True">
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\ashwac.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config2\hardware.hw" LastWriteTime="2026-12-04 19:02:08" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config2\Hardware.hw&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\ashwac.br&quot; -L &quot;AsIecCon: V*, astime: V*, operator: V*, runtime: V*&quot; -c &quot;Config2&quot; -Z &quot;UnitSystem: n.d, Connectivity: n.d, FMUExport: n.d, TextSystem: n.d, ProgrammingSystem: n.d, RemanentData: n.d, AAS: n.d&quot; -M ARM -B J4.93 -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;Config2&quot; -T SG4 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\sysconf.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config2\hardware.hw" LastWriteTime="2026-12-04 19:02:08" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config2\Hardware.hw&quot;  -c &quot;Config2&quot; -sysconf -S &quot;X90CP172_24_00&quot; -Z &quot;UnitSystem: n.d, Connectivity: n.d, FMUExport: n.d, TextSystem: n.d, ProgrammingSystem: n.d, RemanentData: n.d, AAS: n.d&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\sysconf.br&quot; -T SG4 -B J4.93 -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;Config2&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\asfw.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config2\hardware.hw" LastWriteTime="2026-12-04 19:02:08" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config2\Hardware.hw&quot;  -v V1.00.0 -S &quot;X90CP172_24_00&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\asfw.br&quot; -T SG4 -B J4.93 -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;Config2&quot; -zip -s &quot;Config2&quot; -firmware -Z &quot;UnitSystem: n.d, Connectivity: n.d, FMUExport: n.d, TextSystem: n.d, ProgrammingSystem: n.d, RemanentData: n.d, AAS: n.d&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\ashwd.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config2\hardware.hw" LastWriteTime="2026-12-04 19:02:08" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config2\Hardware.hw&quot;  -v V1.00.0 -S &quot;X90CP172_24_00&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\ashwd.br&quot; -T SG4 -B J4.93 -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;Config2&quot; -zip -s &quot;Config2&quot; -hwd -Z &quot;UnitSystem: n.d, Connectivity: n.d, FMUExport: n.d, TextSystem: n.d, ProgrammingSystem: n.d, RemanentData: n.d, AAS: n.d&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\arconfig.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config2\hardware.hw" LastWriteTime="2026-12-04 19:02:08" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config2\x90cp172_24_00\iomap.iom" LastWriteTime="2026-12-04 19:03:18" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config2\Hardware.hw&quot; &quot;$(AS_PROJECT_PATH)\Physical\Config2\X90CP172_24_00\IoMap.iom&quot;  -arconfig -C &quot;/COMT=2500 /RT=1000 /AM=* /SDT=5 /DAIP=10.10.10.10 /REPO=11159 /ANSL=1 /PT=11169&quot; -D &quot;/IF=tcpip /LOPO=11159 /SA=1&quot; -c &quot;Config2&quot; -v V1.00.0 -S &quot;X90CP172_24_00&quot; -Z &quot;UnitSystem: n.d, Connectivity: n.d, FMUExport: n.d, TextSystem: n.d, ProgrammingSystem: n.d, RemanentData: n.d, AAS: n.d&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\arconfig.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\ChannelConfiguration.xml&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\ReActionTechnologyConfiguration.xml&quot; -T SG4 -B J4.93 -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;Config2&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\udbdef.br">
+    <Prerequisite ID="c:\program files\brautomation4\as412\as\technologypackages\unitsystem\n.d\transfer\modules\sg4\udbdef.br" LastWriteTime="2026-05-28 07:51:08" />
+    <CommandLine Parameter="C:\Program Files\BRAutomation4\AS412\AS\TechnologyPackages\UnitSystem\n.d\Transfer\Modules\SG4\udbdef.br, $(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\udbdef.br" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\iomap.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config2\x90cp172_24_00\iomap.iom" LastWriteTime="2026-12-04 19:03:18" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config2\x90cp172_24_00\pvmap.vvm" LastWriteTime="2026-12-04 18:46:52" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config2\hardware.hw" LastWriteTime="2026-12-04 19:02:08" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config2\x90cp172_24_00\cpu.sw" LastWriteTime="2026-12-04 18:46:50" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\channelconfiguration.xml" LastWriteTime="2026-12-04 19:04:10" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config2\X90CP172_24_00\IoMap.iom&quot; &quot;$(AS_PROJECT_PATH)\Physical\Config2\X90CP172_24_00\PvMap.vvm&quot;  -m &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\ConfigInfo.cfi&quot; -g &quot;$(AS_PROJECT_PATH)\Temp\Objects\Declarations.lst&quot; -x &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\ChannelConfiguration.xml&quot; -v V1.00.0 -f &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00&quot; -iomap -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\iomap.br&quot; -T SG4 -B J4.93 -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;Config2.X90CP172_24_00&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\tcdata\tcdata.imx">
+    <Prerequisite ID="c:\program files\brautomation4\as412\as\technologypackages\textsystem\n.d\objectcatalog\elements\textconfig\template\tc.textconfig" LastWriteTime="2026-05-28 07:49:26" />
+    <CommandLine Parameter=" -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\TCData\TCData.imx&quot; -c &quot;C:\Program Files\BRAutomation4\AS412\AS\TechnologyPackages\TextSystem\n.d\ObjectCatalog\Elements\TextConfig\Template\TC.textconfig&quot; -I &quot;C:\Program Files\BRAutomation4\AS\System\J0493&quot; &quot;C:\Program Files\BRAutomation4\AS412\AS\TechnologyPackages\UnitSystem\n.d&quot; -P &quot;$(AS_PROJECT_PATH)&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\tcdata\tcdata.s18d">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\tcdata\tcdata.imx" LastWriteTime="2026-12-04 19:04:06" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\TCData\TCData.imx&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\TCData\TCData.s18d&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\tcdata.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\tcdata\tcdata.s18d" LastWriteTime="2026-12-04 19:04:08" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\TCData\TCData.s18d&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\TCData.br&quot; -t TextModule" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\role.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config2\x90cp172_24_00\accessandsecurity\userrolesystem\role.role" LastWriteTime="2026-12-04 18:46:52" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config2\X90CP172_24_00\AccessAndSecurity\UserRoleSystem\Role.role&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\Role.br&quot; -zip -B J4.93 -z n.d -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;Config2&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\user.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config2\x90cp172_24_00\accessandsecurity\userrolesystem\user.user" LastWriteTime="2026-12-04 18:46:52" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config2\X90CP172_24_00\AccessAndSecurity\UserRoleSystem\User.user&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\User.br&quot; -zip -B J4.93 -z n.d -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;Config2&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\fwrules.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config2\x90cp172_24_00\accessandsecurity\firewall\rules.firewallrules" LastWriteTime="2026-12-04 18:46:52" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config2\X90CP172_24_00\AccessAndSecurity\Firewall\Rules.firewallRules&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\FWRules.br&quot; -zip -B J4.93 -z n.d -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;Config2&quot; " />
+  </Rule>
+  <Rule ID="#cpu_tp.mak">
+    <CommandLine Parameter=" -r -f &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config2\X90CP172_24_00\#cpu_tp.mak&quot; -k" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\binaries\config2\x90cp172_24_00\transfer.lst">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\ashwac.br" LastWriteTime="2026-12-04 19:04:10" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\sysconf.br" LastWriteTime="2026-12-04 19:04:12" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\asfw.br" LastWriteTime="2026-12-04 19:04:12" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\ashwd.br" LastWriteTime="2026-12-04 19:04:14" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\arconfig.br" LastWriteTime="2026-12-04 19:04:12" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\udbdef.br" LastWriteTime="2026-05-28 07:51:08" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\iomap.br" LastWriteTime="2026-12-04 19:04:12" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\tcdata.br" LastWriteTime="2026-12-04 19:04:10" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\role.br" LastWriteTime="2026-12-04 19:04:10" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\user.br" LastWriteTime="2026-12-04 19:04:10" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config2\x90cp172_24_00\fwrules.br" LastWriteTime="2026-12-04 19:04:10" />
+    <CommandLine Parameter=" &quot;$(AS_PROJECT_PATH)\AutoMapper_ToolKit_412.apj&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -o &quot;$(AS_PROJECT_PATH)\Binaries&quot; -c &quot;Config2&quot; -i &quot;C:\Program Files\BRAutomation4\AS412&quot; -S &quot;X90CP172_24_00&quot; -all -A &quot;X90CP&quot; -pil -Z &quot;UnitSystem: n.d, Connectivity: n.d, FMUExport: n.d, TextSystem: n.d, ProgrammingSystem: n.d, RemanentData: n.d, AAS: n.d&quot; -C &quot;/COMT=2500 /RT=1000 /AM=* /SDT=5 /DAIP=10.10.10.10 /REPO=11159 /ANSL=1 /PT=11169&quot; -D &quot;/IF=tcpip /LOPO=11159 /SA=1&quot; -M ARM -T SG4" />
+  </Rule>
+</RuleSetOptions>

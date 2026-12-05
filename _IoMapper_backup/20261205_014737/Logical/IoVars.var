@@ -1,0 +1,12 @@
+(*********************************************************************************
+* Copyright: B&R Industrial Automation
+* Description : Physical IO Variable declaration
+* 
+ *********************************************************************************)
+
+VAR
+	gX90_Do : ARRAY[0..4] OF BOOL;
+	gX90_Ai : ARRAY[0..3] OF INT;
+	gX90_Ao : ARRAY[0..11] OF INT;
+	gX90_StsEnable : ARRAY[0..11] OF BOOL;
+END_VAR

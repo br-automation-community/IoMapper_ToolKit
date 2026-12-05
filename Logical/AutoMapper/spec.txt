@@ -1,0 +1,53 @@
+#(*********************************************************************************
+# Copyright: B&R Industrial Automation
+# Author : Reshmin
+# Description : Configuartion file for the auto IO mapper
+#*********************************************************************************)
+
+[project]
+#*********************************************************************************
+# Mode of the mapping 
+mode = append                
+						# append: map modules that have no mappings yet
+                        # fill   : also map unmapped channels of partly mapped modules
+                        # rebuild: discard class-matching mappings and renumber everything
+
+#*********************************************************************************
+# Order of the mapping							
+order = chain                 
+						# chain: physical X2X order    
+						# name: alphabetical)
+
+config = Config2
+						
+#*********************************************************************************
+# Variable name configuration
+[arrays]    					
+DI = gX90_Di
+DO = gX90_Do
+AI = gX90_Ai
+AO = gX90_Ao
+
+[map]                   # send particular modules to another array
+modules  = X20CM8281d
+class    = DI
+variable = gX90_DiSpare
+
+[map]
+modules  = X20CM8281d
+class    = DO
+variable = gX90_DoSpare
+
+[map]
+modules  = X20CM8281d
+class    = AI
+variable = gX90_AiSpare
+
+[map]
+modules  = X20CM8281d
+class    = AO
+variable = gX90_AoSpare
+
+[class STS_ENABLE]            # define a new class
+match    = ^OutputEnable\d+$     # regular expression on the channel name
+variable = gX90_StsEnable

@@ -1,0 +1,265 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?AutomationStudio FileVersion="4.9"?>
+<BR.AS.HardwareTopology>
+  <TimeStamps>
+    <TimeStamp LogicalPath="Config1.Hardware.hw" LastWriteTime="12/04/2026 21:04:56" />
+  </TimeStamps>
+  <Modules>
+    <Module Name="X20CP3684" Type="X20CP3684" X="100" Y="100" />
+    <Module Name="X20BB80" Type="X20BB80" X="300" Y="249" />
+    <Module Name="X20cBM11" Type="X20cBM11" X="338" Y="249" />
+    <Module Name="X20cDI4371" Type="X20cDI4371" X="338" Y="249" />
+    <Module Name="X20TB12b" Type="X20TB12" X="338" Y="276" />
+    <Module Name="X20cBM11ag" Type="X20cBM11" X="351" Y="249" />
+    <Module Name="X20cDI4371ag" Type="X20cDI4371" X="351" Y="249" />
+    <Module Name="X20TB12bu" Type="X20TB12" X="351" Y="276" />
+    <Module Name="X20cBM11a" Type="X20cBM11" X="364" Y="249" />
+    <Module Name="X20cDI4371a" Type="X20cDI4371" X="364" Y="249" />
+    <Module Name="X20TB12c" Type="X20TB12" X="364" Y="276" />
+    <Module Name="X20cBM11b" Type="X20cBM11" X="377" Y="249" />
+    <Module Name="X20cDI4371b" Type="X20cDI4371" X="377" Y="249" />
+    <Module Name="X20TB12d" Type="X20TB12" X="377" Y="276" />
+    <Module Name="X20cBM11c" Type="X20cBM11" X="390" Y="249" />
+    <Module Name="X20cDI4371c" Type="X20cDI4371" X="390" Y="249" />
+    <Module Name="X20TB12e" Type="X20TB12" X="390" Y="276" />
+    <Module Name="X20cBM11d" Type="X20cBM11" X="403" Y="249" />
+    <Module Name="X20cDI4371d" Type="X20cDI4371" X="403" Y="249" />
+    <Module Name="X20TB12f" Type="X20TB12" X="403" Y="276" />
+    <Module Name="X20cBM11e" Type="X20cBM11" X="416" Y="249" />
+    <Module Name="X20cDI4371e" Type="X20cDI4371" X="416" Y="249" />
+    <Module Name="X20TB12g" Type="X20TB12" X="416" Y="276" />
+    <Module Name="X20cBM11f" Type="X20cBM11" X="429" Y="249" />
+    <Module Name="X20cDI4371f" Type="X20cDI4371" X="429" Y="249" />
+    <Module Name="X20TB12h" Type="X20TB12" X="429" Y="276" />
+    <Module Name="X20cBM11g" Type="X20cBM11" X="442" Y="249" />
+    <Module Name="X20cDI4371g" Type="X20cDI4371" X="442" Y="249" />
+    <Module Name="X20TB12i" Type="X20TB12" X="442" Y="276" />
+    <Module Name="X20cBM11h" Type="X20cBM11" X="455" Y="249" />
+    <Module Name="X20cDI4371h" Type="X20cDI4371" X="455" Y="249" />
+    <Module Name="X20TB12j" Type="X20TB12" X="455" Y="276" />
+    <Module Name="X20cBM11i" Type="X20cBM11" X="468" Y="249" />
+    <Module Name="X20cDI4371i" Type="X20cDI4371" X="468" Y="249" />
+    <Module Name="X20TB12k" Type="X20TB12" X="468" Y="276" />
+    <Module Name="X20cBM11j" Type="X20cBM11" X="481" Y="249" />
+    <Module Name="X20cDI4371j" Type="X20cDI4371" X="481" Y="249" />
+    <Module Name="X20TB12l" Type="X20TB12" X="481" Y="276" />
+    <Module Name="X20cBM11k" Type="X20cBM11" X="494" Y="249" />
+    <Module Name="X20cDI4371k" Type="X20cDI4371" X="494" Y="249" />
+    <Module Name="X20TB12m" Type="X20TB12" X="494" Y="276" />
+    <Module Name="X20cBM11l" Type="X20cBM11" X="507" Y="249" />
+    <Module Name="X20cDI4371l" Type="X20cDI4371" X="507" Y="249" />
+    <Module Name="X20TB12n" Type="X20TB12" X="507" Y="276" />
+    <Module Name="X20cBM11m" Type="X20cBM11" X="520" Y="249" />
+    <Module Name="X20cDI4371m" Type="X20cDI4371" X="520" Y="249" />
+    <Module Name="X20TB12o" Type="X20TB12" X="520" Y="276" />
+    <Module Name="X20cBM11n" Type="X20cBM11" X="533" Y="249" />
+    <Module Name="X20cDI4371n" Type="X20cDI4371" X="533" Y="249" />
+    <Module Name="X20TB12p" Type="X20TB12" X="533" Y="276" />
+    <Module Name="X20cBM11o" Type="X20cBM11" X="546" Y="249" />
+    <Module Name="X20cDI4371o" Type="X20cDI4371" X="546" Y="249" />
+    <Module Name="X20TB12q" Type="X20TB12" X="546" Y="276" />
+    <Module Name="X20cBM11p" Type="X20cBM11" X="559" Y="249" />
+    <Module Name="X20cDI4371p" Type="X20cDI4371" X="559" Y="249" />
+    <Module Name="X20TB12r" Type="X20TB12" X="559" Y="276" />
+    <Module Name="X20cBM11q" Type="X20cBM11" X="572" Y="249" />
+    <Module Name="X20cDI4371q" Type="X20cDI4371" X="572" Y="249" />
+    <Module Name="X20TB12s" Type="X20TB12" X="572" Y="276" />
+    <Module Name="X20cBM11r" Type="X20cBM11" X="585" Y="249" />
+    <Module Name="X20cDI4371r" Type="X20cDI4371" X="585" Y="249" />
+    <Module Name="X20TB12t" Type="X20TB12" X="585" Y="276" />
+    <Module Name="X20cBM11s" Type="X20cBM11" X="598" Y="249" />
+    <Module Name="X20cDI4371s" Type="X20cDI4371" X="598" Y="249" />
+    <Module Name="X20TB12u" Type="X20TB12" X="598" Y="276" />
+    <Module Name="X20cBM11t" Type="X20cBM11" X="611" Y="249" />
+    <Module Name="X20cDI4371t" Type="X20cDI4371" X="611" Y="249" />
+    <Module Name="X20TB12v" Type="X20TB12" X="611" Y="276" />
+    <Module Name="X20cBM11u" Type="X20cBM11" X="624" Y="249" />
+    <Module Name="X20cDI4371u" Type="X20cDI4371" X="624" Y="249" />
+    <Module Name="X20TB12w" Type="X20TB12" X="624" Y="276" />
+    <Module Name="X20cBM11v" Type="X20cBM11" X="637" Y="249" />
+    <Module Name="X20cDI4371v" Type="X20cDI4371" X="637" Y="249" />
+    <Module Name="X20TB12x" Type="X20TB12" X="637" Y="276" />
+    <Module Name="X20cBM11w" Type="X20cBM11" X="650" Y="249" />
+    <Module Name="X20cDI4371w" Type="X20cDI4371" X="650" Y="249" />
+    <Module Name="X20TB12y" Type="X20TB12" X="650" Y="276" />
+    <Module Name="X20cBM11x" Type="X20cBM11" X="663" Y="249" />
+    <Module Name="X20cDI4371x" Type="X20cDI4371" X="663" Y="249" />
+    <Module Name="X20TB12z" Type="X20TB12" X="663" Y="276" />
+    <Module Name="X20cBM11y" Type="X20cBM11" X="676" Y="249" />
+    <Module Name="X20cDI4371y" Type="X20cDI4371" X="676" Y="249" />
+    <Module Name="X20TB12aa" Type="X20TB12" X="676" Y="276" />
+    <Module Name="X20cBM11z" Type="X20cBM11" X="689" Y="249" />
+    <Module Name="X20cDI4371z" Type="X20cDI4371" X="689" Y="249" />
+    <Module Name="X20TB12ab" Type="X20TB12" X="689" Y="276" />
+    <Module Name="X20cBM11aa" Type="X20cBM11" X="702" Y="249" />
+    <Module Name="X20cDI4371aa" Type="X20cDI4371" X="702" Y="249" />
+    <Module Name="X20TB12ac" Type="X20TB12" X="702" Y="276" />
+    <Module Name="X20cBM11ab" Type="X20cBM11" X="715" Y="249" />
+    <Module Name="X20cDI4371ab" Type="X20cDI4371" X="715" Y="249" />
+    <Module Name="X20TB12ad" Type="X20TB12" X="715" Y="276" />
+    <Module Name="X20cBM11ac" Type="X20cBM11" X="728" Y="249" />
+    <Module Name="X20cDI4371ac" Type="X20cDI4371" X="728" Y="249" />
+    <Module Name="X20TB12ae" Type="X20TB12" X="728" Y="276" />
+    <Module Name="X20cBM11ad" Type="X20cBM11" X="741" Y="249" />
+    <Module Name="X20cDI4371ad" Type="X20cDI4371" X="741" Y="249" />
+    <Module Name="X20TB12af" Type="X20TB12" X="741" Y="276" />
+    <Module Name="X20cBM11ae" Type="X20cBM11" X="754" Y="249" />
+    <Module Name="X20cDI4371ae" Type="X20cDI4371" X="754" Y="249" />
+    <Module Name="X20TB12ag" Type="X20TB12" X="754" Y="276" />
+    <Module Name="X20cBM11af" Type="X20cBM11" X="767" Y="249" />
+    <Module Name="X20cDI4371af" Type="X20cDI4371" X="767" Y="249" />
+    <Module Name="X20TB12ah" Type="X20TB12" X="767" Y="276" />
+    <Module Name="X20BM11" Type="X20BM11" X="780" Y="249" />
+    <Module Name="X20DO9321" Type="X20DO9321" X="780" Y="249" />
+    <Module Name="X20TB12ai" Type="X20TB12" X="780" Y="276" />
+    <Module Name="X20BM11a" Type="X20BM11" X="793" Y="249" />
+    <Module Name="X20DO9321a" Type="X20DO9321" X="793" Y="249" />
+    <Module Name="X20TB12aj" Type="X20TB12" X="793" Y="276" />
+    <Module Name="X20BM11b" Type="X20BM11" X="806" Y="249" />
+    <Module Name="X20DO9321b" Type="X20DO9321" X="806" Y="249" />
+    <Module Name="X20TB12ak" Type="X20TB12" X="806" Y="276" />
+    <Module Name="X20BM11c" Type="X20BM11" X="819" Y="249" />
+    <Module Name="X20DO9321c" Type="X20DO9321" X="819" Y="249" />
+    <Module Name="X20TB12al" Type="X20TB12" X="819" Y="276" />
+    <Module Name="X20BM11d" Type="X20BM11" X="832" Y="249" />
+    <Module Name="X20DO9321d" Type="X20DO9321" X="832" Y="249" />
+    <Module Name="X20TB12am" Type="X20TB12" X="832" Y="276" />
+    <Module Name="X20BM11e" Type="X20BM11" X="845" Y="249" />
+    <Module Name="X20DO9321e" Type="X20DO9321" X="845" Y="249" />
+    <Module Name="X20TB12an" Type="X20TB12" X="845" Y="276" />
+    <Module Name="X20BM11f" Type="X20BM11" X="858" Y="249" />
+    <Module Name="X20DO9321f" Type="X20DO9321" X="858" Y="249" />
+    <Module Name="X20TB12ao" Type="X20TB12" X="858" Y="276" />
+    <Module Name="X20BM11g" Type="X20BM11" X="871" Y="249" />
+    <Module Name="X20DO9321g" Type="X20DO9321" X="871" Y="249" />
+    <Module Name="X20TB12ap" Type="X20TB12" X="871" Y="276" />
+    <Module Name="X20BM11h" Type="X20BM11" X="884" Y="249" />
+    <Module Name="X20DO9321h" Type="X20DO9321" X="884" Y="249" />
+    <Module Name="X20TB12aq" Type="X20TB12" X="884" Y="276" />
+    <Module Name="X20BM11i" Type="X20BM11" X="897" Y="249" />
+    <Module Name="X20DO9321i" Type="X20DO9321" X="897" Y="249" />
+    <Module Name="X20TB12ar" Type="X20TB12" X="897" Y="276" />
+    <Module Name="X20BM11j" Type="X20BM11" X="910" Y="249" />
+    <Module Name="X20DO9321j" Type="X20DO9321" X="910" Y="249" />
+    <Module Name="X20TB12as" Type="X20TB12" X="910" Y="276" />
+    <Module Name="X20BM11k" Type="X20BM11" X="923" Y="249" />
+    <Module Name="X20DO9321k" Type="X20DO9321" X="923" Y="249" />
+    <Module Name="X20TB12at" Type="X20TB12" X="923" Y="276" />
+    <Module Name="X20BM11l" Type="X20BM11" X="936" Y="249" />
+    <Module Name="X20DO9321l" Type="X20DO9321" X="936" Y="249" />
+    <Module Name="X20TB12au" Type="X20TB12" X="936" Y="276" />
+    <Module Name="X20BM11m" Type="X20BM11" X="949" Y="249" />
+    <Module Name="X20DO9321m" Type="X20DO9321" X="949" Y="249" />
+    <Module Name="X20TB12av" Type="X20TB12" X="949" Y="276" />
+    <Module Name="X20BM11n" Type="X20BM11" X="962" Y="249" />
+    <Module Name="X20DO9321n" Type="X20DO9321" X="962" Y="249" />
+    <Module Name="X20TB12aw" Type="X20TB12" X="962" Y="276" />
+    <Module Name="X20BM11o" Type="X20BM11" X="975" Y="249" />
+    <Module Name="X20DO9321o" Type="X20DO9321" X="975" Y="249" />
+    <Module Name="X20TB12ax" Type="X20TB12" X="975" Y="276" />
+    <Module Name="X20cBM11ah" Type="X20cBM11" X="988" Y="249" />
+    <Module Name="X20cDI4371ah" Type="X20cDI4371" X="988" Y="249" />
+    <Module Name="X20TB12bv" Type="X20TB12" X="988" Y="276" />
+    <Module Name="X20PS9400" Type="X20PS9400" X="325" Y="249" />
+    <Module Name="X20TB12" Type="X20TB12" X="325" Y="276" />
+    <Module Name="X20BC0083" Type="X20BC0083" X="300" Y="249" />
+    <Module Name="X20BB82" Type="X20BB82" X="388" Y="249" />
+    <Module Name="X20BM11p" Type="X20BM11" X="476" Y="249" />
+    <Module Name="X20CM8281" Type="X20CM8281" X="476" Y="249" />
+    <Module Name="X20TB12ay" Type="X20TB12" X="476" Y="276" />
+    <Module Name="X20BM11q" Type="X20BM11" X="489" Y="249" />
+    <Module Name="X20CM8281a" Type="X20CM8281" X="489" Y="249" />
+    <Module Name="X20TB12az" Type="X20TB12" X="489" Y="276" />
+    <Module Name="X20BM11r" Type="X20BM11" X="502" Y="249" />
+    <Module Name="X20CM8281b" Type="X20CM8281" X="502" Y="249" />
+    <Module Name="X20TB12ba" Type="X20TB12" X="502" Y="276" />
+    <Module Name="X20BM11s" Type="X20BM11" X="515" Y="249" />
+    <Module Name="X20CM8281c" Type="X20CM8281" X="515" Y="249" />
+    <Module Name="X20TB12bb" Type="X20TB12" X="515" Y="276" />
+    <Module Name="X20BM11t" Type="X20BM11" X="528" Y="249" />
+    <Module Name="X20AI2437" Type="X20AI2437" X="528" Y="249" />
+    <Module Name="X20TB12bc" Type="X20TB12" X="528" Y="276" />
+    <Module Name="X20BM11u" Type="X20BM11" X="541" Y="249" />
+    <Module Name="X20AI2437a" Type="X20AI2437" X="541" Y="249" />
+    <Module Name="X20TB12bd" Type="X20TB12" X="541" Y="276" />
+    <Module Name="X20BM11v" Type="X20BM11" X="554" Y="249" />
+    <Module Name="X20AI2437b" Type="X20AI2437" X="554" Y="249" />
+    <Module Name="X20TB12be" Type="X20TB12" X="554" Y="276" />
+    <Module Name="X20BM11w" Type="X20BM11" X="567" Y="249" />
+    <Module Name="X20AI2437c" Type="X20AI2437" X="567" Y="249" />
+    <Module Name="X20TB12bf" Type="X20TB12" X="567" Y="276" />
+    <Module Name="X20BM11x" Type="X20BM11" X="580" Y="249" />
+    <Module Name="X20AI2437d" Type="X20AI2437" X="580" Y="249" />
+    <Module Name="X20TB12bg" Type="X20TB12" X="580" Y="276" />
+    <Module Name="X20BM11y" Type="X20BM11" X="593" Y="249" />
+    <Module Name="X20AI2437e" Type="X20AI2437" X="593" Y="249" />
+    <Module Name="X20TB12bh" Type="X20TB12" X="593" Y="276" />
+    <Module Name="X20BM11z" Type="X20BM11" X="606" Y="249" />
+    <Module Name="X20AI2437f" Type="X20AI2437" X="606" Y="249" />
+    <Module Name="X20TB12bi" Type="X20TB12" X="606" Y="276" />
+    <Module Name="X20BM11aa" Type="X20BM11" X="619" Y="249" />
+    <Module Name="X20AI2437g" Type="X20AI2437" X="619" Y="249" />
+    <Module Name="X20TB12bj" Type="X20TB12" X="619" Y="276" />
+    <Module Name="X20BM11ab" Type="X20BM11" X="632" Y="249" />
+    <Module Name="X20AI2437h" Type="X20AI2437" X="632" Y="249" />
+    <Module Name="X20TB12bk" Type="X20TB12" X="632" Y="276" />
+    <Module Name="X20BM11ac" Type="X20BM11" X="645" Y="249" />
+    <Module Name="X20AI2437i" Type="X20AI2437" X="645" Y="249" />
+    <Module Name="X20TB12bl" Type="X20TB12" X="645" Y="276" />
+    <Module Name="X20BM11ad" Type="X20BM11" X="658" Y="249" />
+    <Module Name="X20AI2437j" Type="X20AI2437" X="658" Y="249" />
+    <Module Name="X20TB12bm" Type="X20TB12" X="658" Y="276" />
+    <Module Name="X20BM11ae" Type="X20BM11" X="671" Y="249" />
+    <Module Name="X20AO2622" Type="X20AO2622" X="671" Y="249" />
+    <Module Name="X20TB12bn" Type="X20TB12" X="671" Y="276" />
+    <Module Name="X20BM11af" Type="X20BM11" X="684" Y="249" />
+    <Module Name="X20AO2622a" Type="X20AO2622" X="684" Y="249" />
+    <Module Name="X20TB12bo" Type="X20TB12" X="684" Y="276" />
+    <Module Name="X20BM11ag" Type="X20BM11" X="697" Y="249" />
+    <Module Name="X20AO2622b" Type="X20AO2622" X="697" Y="249" />
+    <Module Name="X20TB12bp" Type="X20TB12" X="697" Y="276" />
+    <Module Name="X20BM11ah" Type="X20BM11" X="710" Y="249" />
+    <Module Name="X20AO2622c" Type="X20AO2622" X="710" Y="249" />
+    <Module Name="X20TB12bq" Type="X20TB12" X="710" Y="276" />
+    <Module Name="X20BM11ai" Type="X20BM11" X="723" Y="249" />
+    <Module Name="X20AO4635" Type="X20AO4635" X="723" Y="249" />
+    <Module Name="X20TB12br" Type="X20TB12" X="723" Y="276" />
+    <Module Name="X20BM11aj" Type="X20BM11" X="736" Y="249" />
+    <Module Name="X20AO4635a" Type="X20AO4635" X="736" Y="249" />
+    <Module Name="X20TB12bs" Type="X20TB12" X="736" Y="276" />
+    <Module Name="X20BM11ak" Type="X20BM11" X="749" Y="249" />
+    <Module Name="X20AO4635b" Type="X20AO4635" X="749" Y="249" />
+    <Module Name="X20TB12bt" Type="X20TB12" X="749" Y="276" />
+    <Module Name="X20PS9400a" Type="X20PS9400" X="463" Y="249" />
+    <Module Name="X20TB12a" Type="X20TB12" X="463" Y="276" />
+    <Module Name="X20BC1083" Type="X20BC1083" X="438" Y="249" />
+    <Module Name="X20cDI4371ak" Type="X20cDI4371" X="322" Y="290" />
+    <Module Name="X20cBM11ak" Type="X20cBM11" X="322" Y="290" />
+    <Module Name="X20TB12ca" Type="X20TB12" X="322" Y="317" />
+    <Module Name="X20cDI4371al" Type="X20cDI4371" X="335" Y="290" />
+    <Module Name="X20cBM11al" Type="X20cBM11" X="335" Y="290" />
+    <Module Name="X20TB12cb" Type="X20TB12" X="335" Y="317" />
+  </Modules>
+  <Links>
+    <Link From="X20CP3684" To="X20BC0083" FromPort="IF3" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="156" Y="187" />
+      <Point X="156" Y="187" />
+      <Point X="156" Y="200" />
+      <Point X="156" Y="324" />
+      <Point X="299" Y="324" />
+      <Point X="314" Y="324" />
+      <Point X="314" Y="324" />
+    </Link>
+    <Link From="X20BC0083" To="X20BC1083" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="314" Y="339" />
+      <Point X="314" Y="339" />
+      <Point X="314" Y="349" />
+      <Point X="314" Y="355" />
+      <Point X="443.75" Y="355" />
+      <Point X="443.75" Y="349" />
+      <Point X="443.75" Y="324" />
+      <Point X="452" Y="324" />
+    </Link>
+  </Links>
+  <InfoElements />
+</BR.AS.HardwareTopology>

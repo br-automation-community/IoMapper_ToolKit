@@ -1,0 +1,701 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.12.11.2 FileVersion="4.9"?>
+<Hardware xmlns="http://br-automation.co.at/AS/Hardware">
+  <Module Name="X20AI2437" Type="X20AI2437" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bc" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11t" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AI2437a" Type="X20AI2437" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bd" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11u" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AI2437b" Type="X20AI2437" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12be" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11v" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AI2437c" Type="X20AI2437" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bf" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11w" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AI2437d" Type="X20AI2437" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bg" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11x" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AI2437e" Type="X20AI2437" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bh" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11y" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AI2437f" Type="X20AI2437" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bi" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11z" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AI2437g" Type="X20AI2437" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bj" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11aa" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AI2437h" Type="X20AI2437" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bk" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11ab" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AI2437i" Type="X20AI2437" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bl" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11ac" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AI2437j" Type="X20AI2437" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bm" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11ad" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AO2437" Type="X20AO2437" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bw" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11al" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AO2622" Type="X20AO2622" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bn" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11ae" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AO2622a" Type="X20AO2622" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bo" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11af" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AO2622b" Type="X20AO2622" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bp" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11ag" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AO2622c" Type="X20AO2622" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bq" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11ah" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AO4635" Type="X20AO4635" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12br" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11ai" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AO4635a" Type="X20AO4635" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bs" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11aj" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20AO4635b" Type="X20AO4635" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bt" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11ak" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20BB80" Type="X20BB80" Version="1.1.0.0" />
+  <Module Name="X20BB82" Type="X20BB82" Version="1.1.0.0" />
+  <Module Name="X20BC0083" Type="X20BC0083" Version="2.18.0.0">
+    <Connection Connector="PLK1" TargetModule="X20CP3684" TargetConnector="IF3" NodeNumber="1">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="X20BC1083" TargetConnector="PLK1" NodeNumber="1">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="SL" TargetModule="X20BB80" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20BC1083" Type="X20BC1083" Version="2.14.0.0">
+    <Connection Connector="PLK1" TargetModule="X20BC0083" TargetConnector="PLK2" NodeNumber="2">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="X67BC8331" TargetConnector="PLK1" NodeNumber="2">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="SL" TargetModule="X20BB82" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20BM11" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11af" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11a" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11aa" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11z" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11ab" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11aa" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11ac" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11ab" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11ad" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11ac" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11ae" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11ad" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11af" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11ae" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11ag" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11af" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11ah" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11ag" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11ai" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11ah" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11aj" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11ai" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11ak" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11aj" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11al" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20CP3684" TargetConnector="IF6" />
+  </Module>
+  <Module Name="X20BM11am" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11ak" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11b" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11a" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11c" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11b" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11d" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11c" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11e" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11d" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11f" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11e" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11g" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11f" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11h" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11g" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11i" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11h" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11j" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11i" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11k" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11j" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11l" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11k" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11m" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11l" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11n" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11m" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11o" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11n" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11p" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BB82" TargetConnector="IF1" />
+  </Module>
+  <Module Name="X20BM11q" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11p" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11r" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11q" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11s" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11r" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11t" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11s" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11u" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11t" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11v" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11u" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11w" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11v" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11x" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11w" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11y" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11x" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11z" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11y" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20CM8281" Type="X20CM8281" Version="1.5.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ay" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11p" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20CM8281a" Type="X20CM8281" Version="1.5.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12az" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11q" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20CM8281b" Type="X20CM8281" Version="1.5.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ba" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11r" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20CM8281c" Type="X20CM8281" Version="1.5.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bb" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11s" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20CM8281d" Type="X20CM8281" Version="1.5.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bz" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11am" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20CP3684" Type="X20CP3684" Version="1.5.0.0">
+    <Connector Name="IF2">
+      <Parameter ID="ActivateDevice" Value="1" />
+    </Connector>
+    <Group ID="FileDevice1" />
+    <Parameter ID="FileDeviceName1" Value="USER" />
+    <Parameter ID="FileDevicePath1" Value="USER_PATH" />
+  </Module>
+  <Module Name="X20DO9321" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ai" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321a" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12aj" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11a" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321b" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ak" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11b" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321c" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12al" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11c" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321d" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12am" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11d" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321e" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12an" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11e" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321f" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ao" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11f" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321g" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ap" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11g" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321h" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12aq" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11h" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321i" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ar" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11i" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321j" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12as" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11j" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321k" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12at" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11k" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321l" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12au" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11l" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321m" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12av" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11m" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321n" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12aw" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11n" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20DO9321o" Type="X20DO9321" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ax" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11o" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20PS9400" Type="X20PS9400" Version="1.9.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12" TargetConnector="SS" />
+    <Connection Connector="PS" TargetModule="X20BB80" TargetConnector="PS1" />
+  </Module>
+  <Module Name="X20PS9400a" Type="X20PS9400" Version="1.9.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12a" TargetConnector="SS" />
+    <Connection Connector="PS" TargetModule="X20BB82" TargetConnector="PS1" />
+  </Module>
+  <Module Name="X20TB12" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12a" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12aa" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ab" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ac" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ad" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ae" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12af" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ag" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ah" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ai" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12aj" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ak" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12al" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12am" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12an" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ao" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ap" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12aq" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ar" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12as" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12at" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12au" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12av" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12aw" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ax" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ay" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12az" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12b" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ba" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bb" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bc" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bd" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12be" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bf" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bg" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bh" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bi" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bj" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bk" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bl" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bm" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bn" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bo" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bp" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bq" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12br" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bs" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bt" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bu" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bv" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bw" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bx" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12by" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12bz" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12c" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ca" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12cb" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12d" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12e" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12f" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12g" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12h" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12i" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12j" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12k" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12l" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12m" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12n" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12o" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12p" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12q" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12r" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12s" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12t" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12u" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12v" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12w" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12x" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12y" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12z" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20cBM11" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BB80" TargetConnector="IF1" />
+  </Module>
+  <Module Name="X20cBM11a" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11ag" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11aa" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11z" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11ab" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11aa" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11ac" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11ab" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11ad" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11ac" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11ae" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11ad" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11af" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11ae" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11ag" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11ai" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11ah" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11o" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11ai" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11aj" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11aj" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11ak" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11am" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11al" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11ak" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11b" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11a" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11c" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11b" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11d" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11c" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11e" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11d" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11f" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11e" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11g" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11f" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11h" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11g" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11i" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11h" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11j" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11i" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11k" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11j" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11l" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11k" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11m" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11l" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11n" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11m" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11o" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11n" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11p" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11o" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11q" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11p" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11r" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11q" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11s" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11r" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11t" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11s" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11u" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11t" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11v" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11u" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11w" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11v" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11x" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11w" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11y" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11x" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cBM11z" Type="X20cBM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20cBM11y" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20cDI4371" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12b" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371a" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12c" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11a" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371aa" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ac" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11aa" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371ab" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ad" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11ab" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371ac" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ae" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11ac" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371ad" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12af" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11ad" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371ae" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ag" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11ae" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371af" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ah" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11af" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371ag" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bu" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11ag" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371ah" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bv" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11ah" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371ai" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12bx" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11ai" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371aj" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12by" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11aj" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371ak" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ca" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11ak" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20cDI4371al" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12cb" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11al" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20cDI4371b" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12d" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11b" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371c" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12e" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11c" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371d" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12f" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11d" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371e" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12g" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11e" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371f" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12h" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11f" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371g" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12i" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11g" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371h" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12j" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11h" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371i" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12k" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11i" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371j" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12l" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11j" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371k" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12m" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11k" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371l" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12n" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11l" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371m" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12o" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11m" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371n" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12p" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11n" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371o" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12q" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11o" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371p" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12r" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11p" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371q" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12s" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11q" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371r" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12t" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11r" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371s" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12u" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11s" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371t" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12v" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11t" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371u" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12w" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11u" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371v" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12x" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11v" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371w" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12y" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11w" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371x" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12z" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11x" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371y" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12aa" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11y" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20cDI4371z" Type="X20cDI4371" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ab" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20cBM11z" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X67BC8331" Type="X67BC8331" Version="2.14.0.0">
+    <Connection Connector="PLK1" TargetModule="X20BC1083" TargetConnector="PLK2" NodeNumber="3">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+  </Module>
+  <Module Name="X67DI1371.L08" Type="X67DI1371.L08" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X67DI1371a" TargetConnector="X2X2">
+      <Cable Type="X2XCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+  </Module>
+  <Module Name="X67DI1371F" Type="X67DI1371" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X67BC8331" TargetConnector="IF1">
+      <Cable Type="X2XCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+  </Module>
+  <Module Name="X67DI1371a" Type="X67DI1371" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X67DI1371F" TargetConnector="X2X2">
+      <Cable Type="X2XCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+  </Module>
+  <Module Name="X67DO9332.L12" Type="X67DO9332.L12" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X67DI1371.L08" TargetConnector="X2X2">
+      <Cable Type="X2XCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+  </Module>
+</Hardware>

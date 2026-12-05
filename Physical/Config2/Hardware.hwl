@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?AutomationStudio FileVersion="4.9"?>
+<BR.AS.HardwareTopology>
+  <TimeStamps>
+    <TimeStamp LogicalPath="Config2.Hardware.hw" LastWriteTime="12/05/2026 00:17:28" />
+  </TimeStamps>
+  <Modules>
+    <Module Name="X90CP172_24_00" Type="X90CP172.24-00" X="100" Y="100" />
+    <Module Name="X90RO440.05-00" Type="X90RO440.05-00" X="318" Y="202" />
+    <Module Name="X90AO410.08-00" Type="X90AO410.08-00" X="318" Y="179" />
+    <Module Name="X90AO410.04-00" Type="X90AO410.04-00" X="318" Y="156" />
+    <Module Name="X90DI110.10-00" Type="X90DI110.10-00" X="318" Y="133" />
+    <Module Name="X1" Type="X1" X="318" Y="110" />
+  </Modules>
+  <Links />
+  <InfoElements />
+</BR.AS.HardwareTopology>

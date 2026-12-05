@@ -1,0 +1,1282 @@
+<?xml version="1.0"?>
+<?AutomationRuntimeIOSystem Version = 1.0?>
+<IOCFG xmlns="http://www.br-automation.com/AR/IO" Version="2.0">
+  <Module ID="$root" Hardware="X20CP3684">
+    <Parameter ID="HardwareModuleName" Value="X20CP3684" />
+    <Parameter ID="SimulationIPAddress" Value="127.0.0.1" />
+    <Parameter ID="SimulationInaPort" Value="11160" Type="UDINT" />
+    <Parameter ID="SimulationInaNodeNumber" Value="1" Type="UDINT" />
+    <Parameter ID="SimulationModeOpcUa" Value="on" />
+    <Parameter ID="ActivateDtmServer" Value="0" Type="UDINT" />
+  </Module>
+  <Module ID="IF2" Hardware="X20CP3684">
+    <Parameter ID="DeviceDescription" Value="gei" />
+    <Parameter ID="EthInterfaceRedundant" Value="0" />
+    <Parameter ID="ActivateOSAFT" Value="0" />
+  </Module>
+  <Module ID="IF2.OPCUA" Hardware="OPCUA">
+    <Parameter ID="ActivateOpcUa" Value="1" Type="INT" />
+  </Module>
+  <Module ID="IF2.SITEMAN" Hardware="SITEMAN">
+    <Parameter ID="ActivateSiteMan" Value="1" Type="INT" />
+  </Module>
+  <Module ID="IF3" Hardware="X20CP3684">
+    <Parameter ID="Operation" Value="EPL-V2" />
+    <Parameter ID="MtuSize" Value="300" Type="UDINT" />
+  </Module>
+  <Module ID="IF3.PLK" Hardware="EPL-V2">
+    <Parameter ID="EplInterfaceRedundant" Value="0" />
+    <Parameter ID="EplHostName" Value="br-automation" />
+    <Parameter ID="CycleTime" Value="2000" Type="UDINT" />
+    <Parameter ID="Synchron" Value="on" />
+    <Parameter ID="MuxPrescaler" Value="8" Type="UDINT" />
+    <Parameter ID="Mode" Value="MN" />
+    <Parameter ID="NodeID" Value="240" Type="DINT" />
+    <Parameter ID="AsyncTimeout" Value="25" Type="UDINT" />
+    <Parameter ID="TransferOnlyActive" Value="off" />
+    <Parameter ID="OutputJustInTime" Value="off" />
+    <Parameter ID="BasicEthernetInServiceMode" Value="off" />
+    <Parameter ID="EplNatSubnet" Value="192.168.101.0" />
+    <Parameter ID="EPL_LossFrameTolerance" Value="-1" Type="DINT" />
+    <Parameter ID="ApplSwDate" Value="0" Type="UDINT" />
+    <Parameter ID="ApplSwTime" Value="0" Type="UDINT" />
+    <Parameter ID="BusCycleTrigger" Value="auto" />
+    <Parameter ID="OutputCycleTrigger" Value="auto" />
+  </Module>
+  <Module ID="IF3.ST1" Hardware="X20BC0083">
+    <Parameter ID="HardwareModuleName" Value="X20BC0083" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="LinkSelectorInfo" Value="off" />
+    <Parameter ID="IPGateway" Value="240" Type="DINT" />
+    <Parameter ID="Mode" Value="CN" />
+    <Parameter ID="ResponseTimeout" Value="25" Type="UDINT" />
+    <Parameter ID="CiR" Value="off" />
+    <Parameter ID="MuxNetworkSlot" Value="0" Type="UDINT" />
+    <Parameter ID="MinimalInputLatency" Value="off" />
+    <Parameter ID="EPL_Chained" Value="off" />
+    <Parameter ID="EPL_PReqDataInPResMN" Value="off" />
+    <Parameter ID="SyncMode" Value="SoC" />
+    <Parameter ID="EnableDNA" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1" Hardware="IF1">
+    <Parameter ID="QLinkMinBitsize" Value="8" Type="UDINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.X2X" Hardware="X2X">
+    <Parameter ID="CycleTime" Value="2000" Type="UDINT" />
+    <Parameter ID="Synchron" Value="on" />
+    <Parameter ID="BusLength" Value="1000" Type="UDINT" />
+    <Parameter ID="Stations" Value="64" Type="UDINT" />
+    <Parameter ID="AsyncPayload" Value="80" Type="UDINT" />
+    <Parameter ID="Asymmetric" Value="off" />
+    <Parameter ID="CyclicX2XNettime" Value="off" />
+    <Parameter ID="CiR" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST1" Hardware="X20PS9400a">
+    <Parameter ID="HardwareModuleName" Value="X20PS9400" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST1.IO" Hardware="X20PS9400a">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="PowerInfo" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST2" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST2.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST3" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371aj" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST3.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST4" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371ai" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST4.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST5" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371ag" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST5.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST6" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371a" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST6.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST7" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371b" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST7.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST8" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371c" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST8.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST9" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371d" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST9.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST10" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371e" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST10.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST11" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371f" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST11.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST12" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371g" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST12.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST13" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371h" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST13.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST14" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371i" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST14.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST15" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371j" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST15.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST16" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371k" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST16.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST17" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371l" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST17.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST18" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371m" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST18.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST19" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371n" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST19.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST20" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371o" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST20.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST21" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371p" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST21.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST22" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371q" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST22.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST23" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371r" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST23.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST24" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371s" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST24.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST25" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371t" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST25.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST26" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371u" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST26.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST27" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371v" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST27.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST28" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371w" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST28.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST29" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371x" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST29.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST30" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371y" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST30.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST31" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371z" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST31.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST32" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371aa" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST32.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST33" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371ab" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST33.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST34" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371ac" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST34.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST35" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371ad" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST35.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST36" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371ae" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST36.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST37" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371af" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST37.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST38" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST38.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST39" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321a" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST39.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST40" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321b" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST40.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST41" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321c" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST41.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST42" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321d" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST42.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST43" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321e" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST43.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST44" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321f" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST44.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST45" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321g" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST45.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST46" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321h" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST46.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST47" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321i" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST47.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST48" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321j" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST48.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST49" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321k" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST49.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST50" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321l" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST50.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST51" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321m" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST51.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST52" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321n" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST52.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST53" Hardware="X20DO9321">
+    <Parameter ID="HardwareModuleName" Value="X20DO9321o" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST53.IO" Hardware="X20DO9321">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="DigitalOutputsPacked" Value="off" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST54" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371ah" />
+  </Module>
+  <Module ID="IF3.ST1.IF1.ST54.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST2" Hardware="X20BC1083">
+    <Parameter ID="HardwareModuleName" Value="X20BC1083" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="LinkSelectorInfo" Value="off" />
+    <Parameter ID="IPGateway" Value="240" Type="DINT" />
+    <Parameter ID="Mode" Value="CN" />
+    <Parameter ID="ResponseTimeout" Value="25" Type="UDINT" />
+    <Parameter ID="CiR" Value="off" />
+    <Parameter ID="MuxNetworkSlot" Value="0" Type="UDINT" />
+    <Parameter ID="MinimalInputLatency" Value="off" />
+    <Parameter ID="EPL_Chained" Value="off" />
+    <Parameter ID="EPL_PReqDataInPResMN" Value="off" />
+    <Parameter ID="SyncMode" Value="SoC" />
+    <Parameter ID="EnableDNA" Value="off" />
+  </Module>
+  <Module ID="IF3.ST2.IF1" Hardware="IF1">
+    <Parameter ID="QLinkMinBitsize" Value="8" Type="UDINT" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.X2X" Hardware="X2X">
+    <Parameter ID="CycleTime" Value="2000" Type="UDINT" />
+    <Parameter ID="Synchron" Value="on" />
+    <Parameter ID="BusLength" Value="1000" Type="UDINT" />
+    <Parameter ID="Stations" Value="64" Type="UDINT" />
+    <Parameter ID="AsyncPayload" Value="80" Type="UDINT" />
+    <Parameter ID="Asymmetric" Value="off" />
+    <Parameter ID="CyclicX2XNettime" Value="off" />
+    <Parameter ID="CiR" Value="off" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST1" Hardware="X20PS9400a">
+    <Parameter ID="HardwareModuleName" Value="X20PS9400a" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST1.IO" Hardware="X20PS9400a">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="PowerInfo" Value="off" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST2" Hardware="X20CM8281">
+    <Parameter ID="HardwareModuleName" Value="X20CM8281" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST2.IO" Hardware="X20CM8281">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+    <Parameter ID="InputLatch" Value="off" />
+    <Parameter ID="Counter01Mode" Value="event counter" />
+    <Parameter ID="Counter01Reset" Value="cyclic" />
+    <Parameter ID="Counter02Mode" Value="event counter" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="ChannelType01AI" Value="-10V to +10V" />
+    <Parameter ID="InputFilterAI" Value="off" />
+    <Parameter ID="UpperLimitAI" Value="32767" Type="INT" />
+    <Parameter ID="LowerLimitAI" Value="-32767" Type="INT" />
+    <Parameter ID="ChannelType01AO" Value="-10V to +10V" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST3" Hardware="X20CM8281">
+    <Parameter ID="HardwareModuleName" Value="X20CM8281a" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST3.IO" Hardware="X20CM8281">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+    <Parameter ID="InputLatch" Value="off" />
+    <Parameter ID="Counter01Mode" Value="event counter" />
+    <Parameter ID="Counter01Reset" Value="cyclic" />
+    <Parameter ID="Counter02Mode" Value="event counter" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="ChannelType01AI" Value="-10V to +10V" />
+    <Parameter ID="InputFilterAI" Value="off" />
+    <Parameter ID="UpperLimitAI" Value="32767" Type="INT" />
+    <Parameter ID="LowerLimitAI" Value="-32767" Type="INT" />
+    <Parameter ID="ChannelType01AO" Value="-10V to +10V" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST4" Hardware="X20CM8281">
+    <Parameter ID="HardwareModuleName" Value="X20CM8281b" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST4.IO" Hardware="X20CM8281">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+    <Parameter ID="InputLatch" Value="off" />
+    <Parameter ID="Counter01Mode" Value="event counter" />
+    <Parameter ID="Counter01Reset" Value="cyclic" />
+    <Parameter ID="Counter02Mode" Value="event counter" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="ChannelType01AI" Value="-10V to +10V" />
+    <Parameter ID="InputFilterAI" Value="off" />
+    <Parameter ID="UpperLimitAI" Value="32767" Type="INT" />
+    <Parameter ID="LowerLimitAI" Value="-32767" Type="INT" />
+    <Parameter ID="ChannelType01AO" Value="-10V to +10V" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST5" Hardware="X20CM8281">
+    <Parameter ID="HardwareModuleName" Value="X20CM8281c" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST5.IO" Hardware="X20CM8281">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+    <Parameter ID="InputLatch" Value="off" />
+    <Parameter ID="Counter01Mode" Value="event counter" />
+    <Parameter ID="Counter01Reset" Value="cyclic" />
+    <Parameter ID="Counter02Mode" Value="event counter" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="ChannelType01AI" Value="-10V to +10V" />
+    <Parameter ID="InputFilterAI" Value="off" />
+    <Parameter ID="UpperLimitAI" Value="32767" Type="INT" />
+    <Parameter ID="LowerLimitAI" Value="-32767" Type="INT" />
+    <Parameter ID="ChannelType01AO" Value="-10V to +10V" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST6" Hardware="X20AI2437">
+    <Parameter ID="HardwareModuleName" Value="X20AI2437" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST6.IO" Hardware="X20AI2437">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="PVChannel01Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_1" Value="96" />
+    <Parameter ID="ADCUpperLimit_1" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_1" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_1" Value="on" />
+    <Parameter ID="ADCLowerLimit_1" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_1" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_1" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_1" Value="off" />
+    <Parameter ID="ADCErrorDelay_1" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_1" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_1" Value="packed" />
+    <Parameter ID="PVTimeFormat_1" Value="off" />
+    <Parameter ID="PVChannel02Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_2" Value="96" />
+    <Parameter ID="ADCUpperLimit_2" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_2" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_2" Value="on" />
+    <Parameter ID="ADCLowerLimit_2" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_2" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_2" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_2" Value="off" />
+    <Parameter ID="ADCErrorDelay_2" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_2" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_2" Value="packed" />
+    <Parameter ID="PVTimeFormat_2" Value="off" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST7" Hardware="X20AI2437">
+    <Parameter ID="HardwareModuleName" Value="X20AI2437a" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST7.IO" Hardware="X20AI2437">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="PVChannel01Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_1" Value="96" />
+    <Parameter ID="ADCUpperLimit_1" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_1" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_1" Value="on" />
+    <Parameter ID="ADCLowerLimit_1" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_1" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_1" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_1" Value="off" />
+    <Parameter ID="ADCErrorDelay_1" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_1" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_1" Value="packed" />
+    <Parameter ID="PVTimeFormat_1" Value="off" />
+    <Parameter ID="PVChannel02Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_2" Value="96" />
+    <Parameter ID="ADCUpperLimit_2" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_2" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_2" Value="on" />
+    <Parameter ID="ADCLowerLimit_2" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_2" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_2" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_2" Value="off" />
+    <Parameter ID="ADCErrorDelay_2" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_2" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_2" Value="packed" />
+    <Parameter ID="PVTimeFormat_2" Value="off" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST8" Hardware="X20AI2437">
+    <Parameter ID="HardwareModuleName" Value="X20AI2437b" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST8.IO" Hardware="X20AI2437">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="PVChannel01Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_1" Value="96" />
+    <Parameter ID="ADCUpperLimit_1" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_1" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_1" Value="on" />
+    <Parameter ID="ADCLowerLimit_1" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_1" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_1" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_1" Value="off" />
+    <Parameter ID="ADCErrorDelay_1" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_1" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_1" Value="packed" />
+    <Parameter ID="PVTimeFormat_1" Value="off" />
+    <Parameter ID="PVChannel02Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_2" Value="96" />
+    <Parameter ID="ADCUpperLimit_2" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_2" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_2" Value="on" />
+    <Parameter ID="ADCLowerLimit_2" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_2" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_2" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_2" Value="off" />
+    <Parameter ID="ADCErrorDelay_2" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_2" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_2" Value="packed" />
+    <Parameter ID="PVTimeFormat_2" Value="off" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST9" Hardware="X20AI2437">
+    <Parameter ID="HardwareModuleName" Value="X20AI2437c" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST9.IO" Hardware="X20AI2437">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="PVChannel01Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_1" Value="96" />
+    <Parameter ID="ADCUpperLimit_1" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_1" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_1" Value="on" />
+    <Parameter ID="ADCLowerLimit_1" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_1" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_1" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_1" Value="off" />
+    <Parameter ID="ADCErrorDelay_1" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_1" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_1" Value="packed" />
+    <Parameter ID="PVTimeFormat_1" Value="off" />
+    <Parameter ID="PVChannel02Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_2" Value="96" />
+    <Parameter ID="ADCUpperLimit_2" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_2" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_2" Value="on" />
+    <Parameter ID="ADCLowerLimit_2" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_2" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_2" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_2" Value="off" />
+    <Parameter ID="ADCErrorDelay_2" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_2" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_2" Value="packed" />
+    <Parameter ID="PVTimeFormat_2" Value="off" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST10" Hardware="X20AI2437">
+    <Parameter ID="HardwareModuleName" Value="X20AI2437d" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST10.IO" Hardware="X20AI2437">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="PVChannel01Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_1" Value="96" />
+    <Parameter ID="ADCUpperLimit_1" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_1" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_1" Value="on" />
+    <Parameter ID="ADCLowerLimit_1" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_1" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_1" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_1" Value="off" />
+    <Parameter ID="ADCErrorDelay_1" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_1" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_1" Value="packed" />
+    <Parameter ID="PVTimeFormat_1" Value="off" />
+    <Parameter ID="PVChannel02Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_2" Value="96" />
+    <Parameter ID="ADCUpperLimit_2" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_2" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_2" Value="on" />
+    <Parameter ID="ADCLowerLimit_2" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_2" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_2" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_2" Value="off" />
+    <Parameter ID="ADCErrorDelay_2" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_2" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_2" Value="packed" />
+    <Parameter ID="PVTimeFormat_2" Value="off" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST11" Hardware="X20AI2437">
+    <Parameter ID="HardwareModuleName" Value="X20AI2437e" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST11.IO" Hardware="X20AI2437">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="PVChannel01Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_1" Value="96" />
+    <Parameter ID="ADCUpperLimit_1" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_1" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_1" Value="on" />
+    <Parameter ID="ADCLowerLimit_1" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_1" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_1" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_1" Value="off" />
+    <Parameter ID="ADCErrorDelay_1" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_1" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_1" Value="packed" />
+    <Parameter ID="PVTimeFormat_1" Value="off" />
+    <Parameter ID="PVChannel02Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_2" Value="96" />
+    <Parameter ID="ADCUpperLimit_2" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_2" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_2" Value="on" />
+    <Parameter ID="ADCLowerLimit_2" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_2" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_2" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_2" Value="off" />
+    <Parameter ID="ADCErrorDelay_2" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_2" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_2" Value="packed" />
+    <Parameter ID="PVTimeFormat_2" Value="off" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST12" Hardware="X20AI2437">
+    <Parameter ID="HardwareModuleName" Value="X20AI2437f" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST12.IO" Hardware="X20AI2437">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="PVChannel01Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_1" Value="96" />
+    <Parameter ID="ADCUpperLimit_1" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_1" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_1" Value="on" />
+    <Parameter ID="ADCLowerLimit_1" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_1" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_1" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_1" Value="off" />
+    <Parameter ID="ADCErrorDelay_1" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_1" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_1" Value="packed" />
+    <Parameter ID="PVTimeFormat_1" Value="off" />
+    <Parameter ID="PVChannel02Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_2" Value="96" />
+    <Parameter ID="ADCUpperLimit_2" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_2" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_2" Value="on" />
+    <Parameter ID="ADCLowerLimit_2" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_2" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_2" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_2" Value="off" />
+    <Parameter ID="ADCErrorDelay_2" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_2" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_2" Value="packed" />
+    <Parameter ID="PVTimeFormat_2" Value="off" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST13" Hardware="X20AI2437">
+    <Parameter ID="HardwareModuleName" Value="X20AI2437g" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST13.IO" Hardware="X20AI2437">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="PVChannel01Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_1" Value="96" />
+    <Parameter ID="ADCUpperLimit_1" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_1" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_1" Value="on" />
+    <Parameter ID="ADCLowerLimit_1" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_1" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_1" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_1" Value="off" />
+    <Parameter ID="ADCErrorDelay_1" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_1" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_1" Value="packed" />
+    <Parameter ID="PVTimeFormat_1" Value="off" />
+    <Parameter ID="PVChannel02Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_2" Value="96" />
+    <Parameter ID="ADCUpperLimit_2" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_2" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_2" Value="on" />
+    <Parameter ID="ADCLowerLimit_2" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_2" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_2" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_2" Value="off" />
+    <Parameter ID="ADCErrorDelay_2" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_2" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_2" Value="packed" />
+    <Parameter ID="PVTimeFormat_2" Value="off" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST14" Hardware="X20AI2437">
+    <Parameter ID="HardwareModuleName" Value="X20AI2437h" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST14.IO" Hardware="X20AI2437">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="PVChannel01Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_1" Value="96" />
+    <Parameter ID="ADCUpperLimit_1" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_1" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_1" Value="on" />
+    <Parameter ID="ADCLowerLimit_1" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_1" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_1" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_1" Value="off" />
+    <Parameter ID="ADCErrorDelay_1" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_1" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_1" Value="packed" />
+    <Parameter ID="PVTimeFormat_1" Value="off" />
+    <Parameter ID="PVChannel02Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_2" Value="96" />
+    <Parameter ID="ADCUpperLimit_2" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_2" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_2" Value="on" />
+    <Parameter ID="ADCLowerLimit_2" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_2" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_2" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_2" Value="off" />
+    <Parameter ID="ADCErrorDelay_2" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_2" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_2" Value="packed" />
+    <Parameter ID="PVTimeFormat_2" Value="off" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST15" Hardware="X20AI2437">
+    <Parameter ID="HardwareModuleName" Value="X20AI2437i" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST15.IO" Hardware="X20AI2437">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="PVChannel01Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_1" Value="96" />
+    <Parameter ID="ADCUpperLimit_1" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_1" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_1" Value="on" />
+    <Parameter ID="ADCLowerLimit_1" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_1" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_1" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_1" Value="off" />
+    <Parameter ID="ADCErrorDelay_1" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_1" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_1" Value="packed" />
+    <Parameter ID="PVTimeFormat_1" Value="off" />
+    <Parameter ID="PVChannel02Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_2" Value="96" />
+    <Parameter ID="ADCUpperLimit_2" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_2" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_2" Value="on" />
+    <Parameter ID="ADCLowerLimit_2" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_2" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_2" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_2" Value="off" />
+    <Parameter ID="ADCErrorDelay_2" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_2" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_2" Value="packed" />
+    <Parameter ID="PVTimeFormat_2" Value="off" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST16" Hardware="X20AI2437">
+    <Parameter ID="HardwareModuleName" Value="X20AI2437j" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST16.IO" Hardware="X20AI2437">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="PVChannel01Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_1" Value="96" />
+    <Parameter ID="ADCUpperLimit_1" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_1" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_1" Value="on" />
+    <Parameter ID="ADCLowerLimit_1" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_1" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_1" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_1" Value="off" />
+    <Parameter ID="ADCErrorDelay_1" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_1" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_1" Value="packed" />
+    <Parameter ID="PVTimeFormat_1" Value="off" />
+    <Parameter ID="PVChannel02Activate" Value="0_25for" />
+    <Parameter ID="ADCSamplerate_2" Value="96" />
+    <Parameter ID="ADCUpperLimit_2" Value="21000" Type="INT" />
+    <Parameter ID="ADCHysteres_2" Value="100" Type="INT" />
+    <Parameter ID="UnderflowDet_2" Value="on" />
+    <Parameter ID="ADCLowerLimit_2" Value="3600" Type="INT" />
+    <Parameter ID="OpenLineDet_2" Value="on" />
+    <Parameter ID="ADCOpenLoopLimit_2" Value="2000" Type="INT" />
+    <Parameter ID="SubstituteVal_2" Value="off" />
+    <Parameter ID="ADCErrorDelay_2" Value="2" Type="UINT" />
+    <Parameter ID="ADCSumErrorDelay_2" Value="4000" Type="UINT" />
+    <Parameter ID="StateFormat_2" Value="packed" />
+    <Parameter ID="PVTimeFormat_2" Value="off" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST17" Hardware="X20AO2622">
+    <Parameter ID="HardwareModuleName" Value="X20AO2622" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST17.IO" Hardware="X20AO2622">
+    <Parameter ID="FunctionModel" Value="FunctionModel001" />
+    <Parameter ID="FunctionModelNumber" Value="1" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="ChannelType01" Value="-10V to +10V" />
+    <Parameter ID="ChannelType02" Value="-10V to +10V" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST18" Hardware="X20AO2622">
+    <Parameter ID="HardwareModuleName" Value="X20AO2622a" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST18.IO" Hardware="X20AO2622">
+    <Parameter ID="FunctionModel" Value="FunctionModel001" />
+    <Parameter ID="FunctionModelNumber" Value="1" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="ChannelType01" Value="-10V to +10V" />
+    <Parameter ID="ChannelType02" Value="-10V to +10V" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST19" Hardware="X20AO2622">
+    <Parameter ID="HardwareModuleName" Value="X20AO2622b" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST19.IO" Hardware="X20AO2622">
+    <Parameter ID="FunctionModel" Value="FunctionModel001" />
+    <Parameter ID="FunctionModelNumber" Value="1" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="ChannelType01" Value="-10V to +10V" />
+    <Parameter ID="ChannelType02" Value="-10V to +10V" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST20" Hardware="X20AO2622">
+    <Parameter ID="HardwareModuleName" Value="X20AO2622c" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST20.IO" Hardware="X20AO2622">
+    <Parameter ID="FunctionModel" Value="FunctionModel001" />
+    <Parameter ID="FunctionModelNumber" Value="1" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="ChannelType01" Value="-10V to +10V" />
+    <Parameter ID="ChannelType02" Value="-10V to +10V" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST21" Hardware="X20AO4635">
+    <Parameter ID="HardwareModuleName" Value="X20AO4635" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST21.IO" Hardware="X20AO4635">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="ChannelType01" Value="-10V to +10V" />
+    <Parameter ID="ChannelType02" Value="-10V to +10V" />
+    <Parameter ID="ChannelType03" Value="-10V to +10V" />
+    <Parameter ID="ChannelType04" Value="-10V to +10V" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST22" Hardware="X20AO4635">
+    <Parameter ID="HardwareModuleName" Value="X20AO4635a" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST22.IO" Hardware="X20AO4635">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="ChannelType01" Value="-10V to +10V" />
+    <Parameter ID="ChannelType02" Value="-10V to +10V" />
+    <Parameter ID="ChannelType03" Value="-10V to +10V" />
+    <Parameter ID="ChannelType04" Value="-10V to +10V" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST23" Hardware="X20AO4635">
+    <Parameter ID="HardwareModuleName" Value="X20AO4635b" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST23.IO" Hardware="X20AO4635">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="ChannelType01" Value="-10V to +10V" />
+    <Parameter ID="ChannelType02" Value="-10V to +10V" />
+    <Parameter ID="ChannelType03" Value="-10V to +10V" />
+    <Parameter ID="ChannelType04" Value="-10V to +10V" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST24" Hardware="X20CM8281">
+    <Parameter ID="HardwareModuleName" Value="X20CM8281d" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST24.IO" Hardware="X20CM8281">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+    <Parameter ID="InputLatch" Value="off" />
+    <Parameter ID="Counter01Mode" Value="event counter" />
+    <Parameter ID="Counter01Reset" Value="cyclic" />
+    <Parameter ID="Counter02Mode" Value="event counter" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="ChannelType01AI" Value="-10V to +10V" />
+    <Parameter ID="InputFilterAI" Value="off" />
+    <Parameter ID="UpperLimitAI" Value="32767" Type="INT" />
+    <Parameter ID="LowerLimitAI" Value="-32767" Type="INT" />
+    <Parameter ID="ChannelType01AO" Value="-10V to +10V" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST25" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371ak" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST25.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST26" Hardware="X20cDI4371">
+    <Parameter ID="HardwareModuleName" Value="X20cDI4371al" />
+  </Module>
+  <Module ID="IF3.ST2.IF1.ST26.IO" Hardware="X20cDI4371">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="InputFilter" Value="10" Type="USINT" />
+  </Module>
+  <Module ID="IF3.ST3" Hardware="X67BC8331">
+    <Parameter ID="HardwareModuleName" Value="X67BC8331" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="LinkSelectorInfo" Value="off" />
+    <Parameter ID="IPGateway" Value="240" Type="DINT" />
+    <Parameter ID="Mode" Value="CN" />
+    <Parameter ID="ResponseTimeout" Value="25" Type="UDINT" />
+    <Parameter ID="CiR" Value="off" />
+    <Parameter ID="MuxNetworkSlot" Value="0" Type="UDINT" />
+    <Parameter ID="MinimalInputLatency" Value="off" />
+    <Parameter ID="EPL_Chained" Value="off" />
+    <Parameter ID="EPL_PReqDataInPResMN" Value="off" />
+    <Parameter ID="SyncMode" Value="SoC" />
+    <Parameter ID="EnableDNA" Value="off" />
+  </Module>
+  <Module ID="IF3.ST3.IF1" Hardware="IF1">
+    <Parameter ID="QLinkMinBitsize" Value="8" Type="UDINT" />
+  </Module>
+  <Module ID="IF3.ST3.IF1.X2X" Hardware="X2X">
+    <Parameter ID="CycleTime" Value="2000" Type="UDINT" />
+    <Parameter ID="Synchron" Value="on" />
+    <Parameter ID="BusLength" Value="1000" Type="UDINT" />
+    <Parameter ID="Stations" Value="64" Type="UDINT" />
+    <Parameter ID="AsyncPayload" Value="80" Type="UDINT" />
+    <Parameter ID="Asymmetric" Value="off" />
+    <Parameter ID="CyclicX2XNettime" Value="off" />
+    <Parameter ID="CiR" Value="off" />
+  </Module>
+  <Module ID="IF3.ST3.IF1.ST1" Hardware="X67BC8331io" />
+  <Module ID="IF3.ST3.IF1.ST1.IO" Hardware="X67BC8331io">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="InputFilter" Value="0" Type="USINT" />
+    <Parameter ID="Direction01" Value="input" />
+    <Parameter ID="Direction02" Value="input" />
+    <Parameter ID="Direction03" Value="input" />
+    <Parameter ID="Direction04" Value="input" />
+    <Parameter ID="Direction05" Value="input" />
+    <Parameter ID="Direction06" Value="input" />
+    <Parameter ID="Direction07" Value="input" />
+    <Parameter ID="Direction08" Value="input" />
+  </Module>
+  <Module ID="IF3.ST3.IF1.ST2" Hardware="X67DI1371F">
+    <Parameter ID="HardwareModuleName" Value="X67DI1371F" />
+  </Module>
+  <Module ID="IF3.ST3.IF1.ST2.IO" Hardware="X67DI1371F">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+  </Module>
+  <Module ID="IF3.ST3.IF1.ST3" Hardware="X67DI1371F">
+    <Parameter ID="HardwareModuleName" Value="X67DI1371a" />
+  </Module>
+  <Module ID="IF3.ST3.IF1.ST3.IO" Hardware="X67DI1371F">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+  </Module>
+  <Module ID="IF3.ST3.IF1.ST4" Hardware="X67DI1371.L08">
+    <Parameter ID="HardwareModuleName" Value="X67DI1371.L08" />
+  </Module>
+  <Module ID="IF3.ST3.IF1.ST4.IO" Hardware="X67DI1371.L08">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+  </Module>
+  <Module ID="IF3.ST3.IF1.ST5" Hardware="X67DO9332.L12">
+    <Parameter ID="HardwareModuleName" Value="X67DO9332.L12" />
+  </Module>
+  <Module ID="IF3.ST3.IF1.ST5.IO" Hardware="X67DO9332.L12">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="ActuatorInfo" Value="on" />
+  </Module>
+  <Module ID="IF6.X2X" Hardware="X2X">
+    <Parameter ID="CycleTime" Value="2000" Type="UDINT" />
+    <Parameter ID="Synchron" Value="on" />
+    <Parameter ID="BusLength" Value="1000" Type="UDINT" />
+    <Parameter ID="Stations" Value="64" Type="UDINT" />
+    <Parameter ID="AsyncPayload" Value="80" Type="UDINT" />
+    <Parameter ID="Asymmetric" Value="off" />
+    <Parameter ID="OutputJustInTime" Value="on" />
+    <Parameter ID="BusCycleTrigger" Value="auto" />
+    <Parameter ID="OutputCycleTrigger" Value="auto" />
+  </Module>
+  <Module ID="IF6.ST1" Hardware="X20AO2437">
+    <Parameter ID="HardwareModuleName" Value="X20AO2437" />
+  </Module>
+  <Module ID="IF6.ST1.IO" Hardware="X20AO2437">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="Ch01" Value="on" />
+    <Parameter ID="Scaling_Ch01" Value="D" />
+    <Parameter ID="AnalogStatus_Ch01" Value="packed" />
+    <Parameter ID="DACSlew_Ch01" Value="off" />
+    <Parameter ID="Ch02" Value="on" />
+    <Parameter ID="Scaling_Ch02" Value="D" />
+    <Parameter ID="AnalogStatus_Ch02" Value="packed" />
+    <Parameter ID="DACSlew_Ch02" Value="off" />
+  </Module>
+</IOCFG>

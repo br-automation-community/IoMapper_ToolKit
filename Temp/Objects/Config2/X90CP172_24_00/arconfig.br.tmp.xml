@@ -1,0 +1,183 @@
+<?xml version="1.0"?>
+<?AutomationRuntimeIOSystem Version = 1.0?>
+<IOCFG xmlns="http://www.br-automation.com/AR/IO" Version="2.0">
+  <Module ID="$root" Hardware="X90CP172.24-00">
+    <Parameter ID="HardwareModuleName" Value="X90CP172_24_00" />
+    <Parameter ID="Hardware" Value="2" />
+    <Parameter ID="SimulationIPAddress" Value="127.0.0.1" />
+    <Parameter ID="SimulationInaPort" Value="11160" Type="UDINT" />
+    <Parameter ID="SimulationInaNodeNumber" Value="1" Type="UDINT" />
+    <Parameter ID="SimulationModeOpcUa" Value="on" />
+    <Parameter ID="ActivateDtmServer" Value="0" Type="UDINT" />
+  </Module>
+  <Module ID="IF2" Hardware="X90CP172.24-00">
+    <Parameter ID="ActivateOSAFT" Value="0" />
+  </Module>
+  <Module ID="IF2.OPCUA" Hardware="OPCUA">
+    <Parameter ID="ActivateOpcUa" Value="1" Type="INT" />
+  </Module>
+  <Module ID="IF2.SITEMAN" Hardware="SITEMAN">
+    <Parameter ID="ActivateSiteMan" Value="1" Type="INT" />
+  </Module>
+  <Module ID="IF6.X2X" Hardware="X2X">
+    <Parameter ID="CycleTime" Value="2000" Type="UDINT" />
+    <Parameter ID="Synchron" Value="on" />
+    <Parameter ID="BusLength" Value="1" Type="UDINT" />
+    <Parameter ID="Stations" Value="4" Type="UDINT" />
+    <Parameter ID="AsyncPayload" Value="80" Type="UDINT" />
+    <Parameter ID="Asymmetric" Value="off" />
+    <Parameter ID="OutputJustInTime" Value="on" />
+    <Parameter ID="BusCycleTrigger" Value="auto" />
+    <Parameter ID="OutputCycleTrigger" Value="auto" />
+  </Module>
+  <Module ID="IF6.ST1" Hardware="X90AO410.04-00">
+    <Parameter ID="HardwareModuleName" Value="X90AO410.04-00" />
+  </Module>
+  <Module ID="IF6.ST1.IO" Hardware="X90AO410.04-00">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="AsynForward" Value="6" Type="USINT" />
+    <Parameter ID="FastInit" Value="on" />
+    <Parameter ID="ChannelConfig01" Value="50" />
+    <Parameter ID="ChannelConfig02" Value="50" />
+    <Parameter ID="ChannelConfig03" Value="50" />
+    <Parameter ID="ChannelConfig04" Value="50" />
+  </Module>
+  <Module ID="IF6.ST2" Hardware="X90AT910.04-00">
+    <Parameter ID="HardwareModuleName" Value="X90AT910.04-00" />
+  </Module>
+  <Module ID="IF6.ST2.IO" Hardware="X90AT910.04-00">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="AsynForward" Value="6" Type="USINT" />
+    <Parameter ID="FastInit" Value="on" />
+    <Parameter ID="ThresholdMode" Value="0" Type="UDINT" />
+    <Parameter ID="ChannelConfig01" Value="81" />
+    <Parameter ID="InputLimitation_pin01" Value="0" Type="USINT" />
+    <Parameter ID="InputFilter_Pin01" Value="0" Type="USINT" />
+    <Parameter ID="UpperLimit01" Value="32767" Type="INT" />
+    <Parameter ID="LowerLimit01" Value="0" Type="INT" />
+    <Parameter ID="ChannelConfig02" Value="81" />
+    <Parameter ID="InputLimitation_pin02" Value="0" Type="USINT" />
+    <Parameter ID="InputFilter_Pin02" Value="0" Type="USINT" />
+    <Parameter ID="UpperLimit02" Value="32767" Type="INT" />
+    <Parameter ID="LowerLimit02" Value="0" Type="INT" />
+    <Parameter ID="ChannelConfig03" Value="81" />
+    <Parameter ID="InputLimitation_pin03" Value="0" Type="USINT" />
+    <Parameter ID="InputFilter_Pin03" Value="0" Type="USINT" />
+    <Parameter ID="UpperLimit03" Value="32767" Type="INT" />
+    <Parameter ID="LowerLimit03" Value="0" Type="INT" />
+    <Parameter ID="ChannelConfig04" Value="81" />
+    <Parameter ID="InputLimitation_pin04" Value="0" Type="USINT" />
+    <Parameter ID="InputFilter_Pin04" Value="0" Type="USINT" />
+    <Parameter ID="UpperLimit04" Value="32767" Type="INT" />
+    <Parameter ID="LowerLimit04" Value="0" Type="INT" />
+  </Module>
+  <Module ID="IF6.ST3" Hardware="X90AO410.08-00">
+    <Parameter ID="HardwareModuleName" Value="X90AO410.08-00" />
+  </Module>
+  <Module ID="IF6.ST3.IO" Hardware="X90AO410.08-00">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="AsynForward" Value="6" Type="USINT" />
+    <Parameter ID="FastInit" Value="on" />
+    <Parameter ID="ChannelConfig01" Value="50" />
+    <Parameter ID="ChannelConfig02" Value="50" />
+    <Parameter ID="ChannelConfig03" Value="50" />
+    <Parameter ID="ChannelConfig04" Value="50" />
+    <Parameter ID="ChannelConfig05" Value="50" />
+    <Parameter ID="ChannelConfig06" Value="50" />
+    <Parameter ID="ChannelConfig07" Value="50" />
+    <Parameter ID="ChannelConfig08" Value="50" />
+  </Module>
+  <Module ID="IF6.ST4" Hardware="X90RO440.05-00">
+    <Parameter ID="HardwareModuleName" Value="X90RO440.05-00" />
+  </Module>
+  <Module ID="IF6.ST4.IO" Hardware="X90RO440.05-00">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+  </Module>
+  <Module ID="IF7.CANIO" Hardware="CANIO">
+    <Parameter ID="Timeout" Value="1000" Type="UDINT" />
+    <Parameter ID="Retries" Value="3" Type="UDINT" />
+    <Parameter ID="Mode" Value="CANIO" />
+  </Module>
+  <Module ID="IF8.CANIO" Hardware="CANIO">
+    <Parameter ID="Timeout" Value="1000" Type="UDINT" />
+    <Parameter ID="Retries" Value="3" Type="UDINT" />
+    <Parameter ID="Mode" Value="CANIO" />
+  </Module>
+  <Module ID="IF9.CANIO" Hardware="CANIO">
+    <Parameter ID="Timeout" Value="1000" Type="UDINT" />
+    <Parameter ID="Retries" Value="3" Type="UDINT" />
+    <Parameter ID="Mode" Value="CANIO" />
+  </Module>
+  <Module ID="X1" Hardware="X1">
+    <Parameter ID="HardwareModuleName" Value="X1" />
+    <Parameter ID="ChannelConfig01" Value="0" />
+    <Parameter ID="RealChannelConfig01" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig02" Value="0" />
+    <Parameter ID="RealChannelConfig02" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig03" Value="0" />
+    <Parameter ID="RealChannelConfig03" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig04" Value="0" />
+    <Parameter ID="RealChannelConfig04" Value="0" Type="USINT" />
+    <Parameter ID="IN1_CounterFunction01" Value="0" />
+    <Parameter ID="IN1_Latch01Mode" Value="255" />
+    <Parameter ID="IN1_CounterFunction02" Value="0" />
+    <Parameter ID="IN1_MasterEdgeDetection01" Value="off" />
+    <Parameter ID="IN1_MasterEdgeDetection02" Value="off" />
+    <Parameter ID="IN1_MasterEdgeDetection03" Value="off" />
+    <Parameter ID="IN1_MasterEdgeDetection04" Value="off" />
+    <Parameter ID="ChannelConfig09" Value="0" />
+    <Parameter ID="RealChannelConfig09" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig10" Value="0" />
+    <Parameter ID="RealChannelConfig10" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig11" Value="0" />
+    <Parameter ID="RealChannelConfig11" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig12" Value="0" />
+    <Parameter ID="RealChannelConfig12" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig13" Value="0" />
+    <Parameter ID="RealChannelConfig13" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig14" Value="0" />
+    <Parameter ID="RealChannelConfig14" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig15" Value="0" />
+    <Parameter ID="RealChannelConfig15" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig16" Value="0" />
+    <Parameter ID="RealChannelConfig16" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig25" Value="0" />
+    <Parameter ID="RealChannelConfig25" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig26" Value="0" />
+    <Parameter ID="RealChannelConfig26" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig27" Value="0" />
+    <Parameter ID="RealChannelConfig27" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig28" Value="0" />
+    <Parameter ID="RealChannelConfig28" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig33" Value="0" />
+    <Parameter ID="RealChannelConfig33" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig34" Value="0" />
+    <Parameter ID="RealChannelConfig34" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig35" Value="0" />
+    <Parameter ID="RealChannelConfig35" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig36" Value="0" />
+    <Parameter ID="RealChannelConfig36" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig37" Value="0" />
+    <Parameter ID="RealChannelConfig37" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig38" Value="0" />
+    <Parameter ID="RealChannelConfig38" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig39" Value="0" />
+    <Parameter ID="RealChannelConfig39" Value="0" Type="USINT" />
+    <Parameter ID="ChannelConfig40" Value="0" />
+    <Parameter ID="RealChannelConfig40" Value="0" Type="USINT" />
+    <Parameter ID="OutputEnableConfig" Value="off" />
+    <Parameter ID="SensorSupply" Value="1" Type="USINT" />
+    <Parameter ID="core" Value="core0" />
+    <Parameter ID="IoCoreIn" Value="0" Type="UDINT" />
+    <Parameter ID="InputDelay" Value="0" Type="INT" />
+    <Parameter ID="IoTaskPriorityEdge" Value="250" Type="UDINT" />
+  </Module>
+</IOCFG>

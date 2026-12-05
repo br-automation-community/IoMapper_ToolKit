@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version="4.12.11.2 SP"?>
+<ProjectOptions
+  IecNamingConventions="true"
+  IecKeywordsAsStructureMembers="false"
+  IecExtendedConstants="true"
+  LogicalDirectory="C:\01_Resh\77_Repository\IoMapper_ToolKit\Logical\"
+  TempDirectory="C:\01_Resh\77_Repository\IoMapper_ToolKit\Temp\"
+  AutomationStudioVersion="4.12.11.2 SP"
+  AutomationStudioEdition="Standard"
+  BuildCrossReference="false"
+  ActiveConfiguration="Config2"
+  CreateAnsiCDeclarations="false" />

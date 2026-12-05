@@ -1,0 +1,16 @@
+(*********************************************************************************
+* Copyright: B&R Industrial Automation
+* Description : Physical IO Variable declaration
+* 
+ *********************************************************************************)
+
+VAR
+	gDi : ARRAY[0..203] OF BOOL;
+	gDo : ARRAY[0..207] OF BOOL;
+	gAi : ARRAY[0..25] OF INT;
+	gAo : ARRAY[0..25] OF INT;
+	gAiSpare : ARRAY[0..0] OF INT;
+	gAoSpare : ARRAY[0..0] OF INT;
+	gDiSpare : ARRAY[0..3] OF BOOL;
+	gDoSpare : ARRAY[0..1] OF BOOL;
+END_VAR

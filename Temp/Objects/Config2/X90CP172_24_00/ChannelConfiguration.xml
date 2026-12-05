@@ -1,0 +1,193 @@
+<?xml version="1.0"?>
+<?AutomationRuntimeIOSystem Version = 2.5.0.7?>
+<ChannelConfiguration xmlns="http://www.br-automation.com/AR/IO">
+  <Module ID="$root" Hardware="X90CP172.24-00" HardwareModuleName="X90CP172_24_00" ModuleID="7">
+    <Channel ID="DeviceID" Description="Device ID (First 4 characters of barcode in ASCII)" FromVersion="A4.91" Ext="/HW" Address="2" Direction="IN" Type="UDINT" ChannelType="HWTree" />
+    <Channel ID="ModuleID" Description="Module ID of CPU board" Ext="/HW" Address="1" Direction="IN" Type="UINT" ChannelType="ModuleID" />
+    <Channel ID="HardwareVariant" Description="Hardware variant" Ext="/HW" Address="15" Direction="IN" Type="UINT" ChannelType="HardwareVariant" />
+    <Channel ID="FirmwareVersion" Description="Firmware version" Ext="/HW" Address="16" Direction="IN" Type="UINT" ChannelType="FirmwareVersion" />
+    <Channel ID="DeviceSerialNumber" Description="Serial number of device" FromVersion="A4.91" Ext="/HW" Address="3" Direction="IN" Type="UDINT" ChannelType="HWTree" />
+    <Channel ID="SerialNumber" Description="Serial number of CPU board" Ext="/HW" Address="0" Direction="IN" Type="UDINT" ChannelType="SerialNumber" />
+    <Channel ID="StorageWear" Description="Wear level of storage medium in percent" FromVersion="A4.90" Ext="/HW" Address="10" Direction="IN" Type="UINT" Sig_Ana_0percent_100percent_genuine="1" ChannelType="GenericFuncCall" Function="storageDpWear" CyclicUpdate="1" />
+    <Channel ID="TemperatureCPU" Description="Temperature CPU [0.1 °C] (120 °C max)" Ext="/HW" Address="4" Direction="IN" Type="INT" ChannelType="Temp" Ordinal="2" />
+    <Channel ID="TemperatureENV1" Description="Temperature mainboard memory [0.1 °C] (95 °C max)" Ext="/HW" Address="5" Direction="IN" Type="INT" ChannelType="Temp" Ordinal="1" />
+    <Channel ID="TemperatureENV2" Description="Temperature mainboard PCB [0.1 °C] (100 °C max)" Ext="/HW" Address="6" Direction="IN" Type="INT" ChannelType="GenericFuncCall" Function="HwGetGenericIntData" FuncParam1="144" CyclicUpdate="1" />
+    <Channel ID="TemperatureENV3" Description="Temperature mainboard relay [0.1 °C] (110 °C max)" Ext="/HW" Address="7" Direction="IN" Type="INT" ChannelType="GenericFuncCall" Function="HwGetGenericIntData" FuncParam1="145" CyclicUpdate="1" />
+    <Channel ID="TemperatureENV4" Description="Temperature mainboard X1.C [0.1 °C] (110 °C max)" Ext="/HW" Address="8" Direction="IN" Type="INT" ChannelType="GenericFuncCall" Function="HwGetGenericIntData" FuncParam1="146" CyclicUpdate="1" />
+    <Channel ID="SystemTime" Description="System time at the start of the current task cycle [µs]" Ext="/HW" Address="9" Direction="IN" Type="DINT" ChannelType="SystemTime" />
+    <Channel ID="IF6.CycleCount" Description="Number of bus cycles" FromVersion="I2.85" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.BreakCount" Description="Number of bus cycles with set break signal" FromVersion="I2.85" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.Nettime" Description="Timestamp when the current input frame was started  [µs]" FromVersion="I2.90" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.SyncErrorCount" Description="Number of failed synchronous frames" FromVersion="I2.85" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.SyncSramErrorCount" Description="Number of memory access errors within synchronous frame (overflow/underrun)" FromVersion="I2.85" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.SyncBusyErrorCount" Description="Number of not sent synchronous frames (sender not ready)" FromVersion="I2.85" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.SyncNoRxErrorCount" Description="Number of not received synchronous frames (timeout)" FromVersion="I2.85" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.SyncFormatErrorCount" Description="Number of faulty synchronous frames" FromVersion="I2.85" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.SyncPendingErrorCount" Description="Number of synchronous frames which could not be sent because of receiving a frame" FromVersion="I2.85" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.AsyncErrorCount" Description="Number of failed asynchronous frames" FromVersion="I2.85" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.AsyncSramErrorCount" Description="Number of memory access errors within asynchronous frame (overflow/underrun)" FromVersion="I2.85" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.AsyncBusyErrorCount" Description="Number of not sent asynchronous frames (sender not ready)" FromVersion="I2.85" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.AsyncNoRxErrorCount" Description="Number of not received asynchronous frames (timeout)" FromVersion="I2.85" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.AsyncFormatErrorCount" Description="Number of faulty asynchronous frames" FromVersion="I2.85" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.AsyncPendingErrorCount" Description="Number of asynchronous frames which could not be sent because of receiving a frame" FromVersion="I2.85" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.DMALateOutputErrorCount" Description="Number of cycles when DMA for cyclic outputs was too late" FromVersion="G2.93" Ext="/INFO" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.NrOfStationsMax" Description="Number of max. stations" FromVersion="A3.08" Ext="/INFO" Address="0x80000113" Direction="IN" Type="USINT" Sig_St_Usint="1" />
+    <Channel ID="IF6.NrOfStationsConfigured" Description="Number of configured stations" FromVersion="A3.08" Ext="/INFO" Address="0x80000114" Direction="IN" Type="USINT" Sig_St_Usint="1" />
+    <Channel ID="IF6.StationAtBusEnd" Description="Station at end of bus" FromVersion="A3.08" Ext="/INFO" Address="0x80000115" Direction="IN" Type="USINT" Sig_St_Usint="1" />
+    <Channel ID="IF6.StationAtBusEndChangeTime" Description="Time of last change at station on end of bus" FromVersion="A3.08" Ext="/INFO" Address="0xC0000115" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" />
+    <Channel ID="IF6.StationPastOutFrameError" Description="First station which recognizes output frame error" FromVersion="A3.08" Ext="/INFO" Address="0x80000116" Direction="IN" Type="USINT" Sig_St_Usint="1" />
+    <Channel ID="IF6.StationPastOutFrameErrorChangeTime" Description="Time of last change of channel StationPastOutFrameError" FromVersion="A3.08" Ext="/INFO" Address="0xC0000116" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" />
+    <Channel ID="IF6.StationPastInFrameError" Description="First station which recognizes input frame error" FromVersion="A3.08" Ext="/INFO" Address="0x80000117" Direction="IN" Type="USINT" Sig_St_Usint="1" />
+    <Channel ID="IF6.StationPastInFrameErrorChangeTime" Description="Time of last change of channel StationPastInFrameError" FromVersion="A3.08" Ext="/INFO" Address="0xC0000117" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" />
+    <Channel ID="IF6.SyncInFrameSize" Description="Size of synchronous input frame [Bytes]" FromVersion="A3.08" Ext="/INFO" Address="0x80000118" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.SyncOutFrameSize" Description="Size of synchronous output frame [Bytes]" FromVersion="A3.08" Ext="/INFO" Address="0x80000119" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.AsyncFrameSize" Description="Size of asynchronous frame [Bytes]" FromVersion="A3.08" Ext="/INFO" Address="0x8000011A" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.AsyncFrameSpareSize" Description="Size reserve within asynchronous frame [Bytes]" FromVersion="A3.08" Ext="/INFO" Address="0x8000011B" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+    <Channel ID="IF6.BusLengthConfigured" Description="Configured bus length [m]" FromVersion="A3.08" Ext="/INFO" Address="0x8000011C" Direction="IN" Type="DINT" Sig_St_Dint="1" />
+  </Module>
+  <Module ID="X1" Hardware="X1" HardwareModuleName="X1" ModuleID="19" Simulatable="true">
+    <Channel ID="EdgeLostErrorCount" Description="Edges lost" FromVersion="A4.90" Address="0x018A" Direction="IN" Type="INT" />
+    <Channel ID="EdgeLateErrorCount" Description="Edges were delayed" FromVersion="A4.90" Address="0x018E" Direction="IN" Type="INT" />
+    <Channel ID="CurrentOverloadShutdown" Description="Switching off the outputs due to current overload" Address="0x1001" BitOffset="2" Direction="IN" Type="BOOL" />
+    <Channel ID="StatusSensorSupply" Description="Status sensor supply (1 = ok)" Address="0x1001" BitOffset="3" Direction="IN" Type="BOOL" />
+    <Channel ID="StatusIgnition" Description="Status of the ignition pin" Address="0x1001" BitOffset="5" Direction="IN" Type="BOOL" />
+    <Channel ID="OutputEnabled" Description="Status of the enable wire (1 = active)" Address="0x1001" BitOffset="4" Direction="IN" Type="BOOL" />
+    <Channel ID="CurrentOverloadShutdownClear" Description="Clear shutdown bit" Address="0x5001" BitOffset="2" Direction="OUT" Type="BOOL" />
+    <Channel ID="TotalCurrentPositiv" Description="Total current (0-45 A, positive)" Address="0x1006" Direction="IN" Type="INT" />
+    <Channel ID="TotalCurrentNegativ" Description="Total current (0-45 A, negativ)" Address="0x101E" Direction="IN" Type="INT" />
+    <Channel ID="SupplyVoltageSensor01" Description="Sensor supply voltage (0-11 V)" Address="0x100A" Direction="IN" Type="INT" />
+    <Channel ID="SupplyVoltageSensor02" Description="Sensor supply voltage (0-11 V)" Address="0x1022" Direction="IN" Type="INT" />
+    <Channel ID="SupplyVoltageOutput01" Description="Supply voltage (0-40 V)" Address="0x100E" Direction="IN" Type="INT" />
+    <Channel ID="SupplyVoltageOutput02" Description="Supply voltage (0-40 V)" Address="0x1012" Direction="IN" Type="INT" />
+    <Channel ID="SupplyVoltageCpu" Description="CPU supply voltage (0-40 V)" Address="0x1016" Direction="IN" Type="INT" />
+    <Channel ID="Temperature" Description="Temperature mainboard X1.A [0,1 °C] (110 °C max)" Address="0x101A" Direction="IN" Type="INT" />
+  </Module>
+  <Module ID="IF6.ST1" Hardware="X90AO410.04-00" HardwareModuleName="X90AO410.04-00" ModuleID="1" Simulatable="true">
+    <Channel ID="ModuleOk" Description="Module status (1 = module present)" Ext="/OK" Address="0" Direction="IN" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="SerialNumber" Description="Serial number" Ext="/INFO" Address="4" Direction="IN" Type="UDINT" Sig_St_Udint="1" />
+    <Channel ID="ModuleID" Description="Module ID" Ext="/INFO" Address="10" Direction="IN" Type="UINT" Sig_St_Uint="1" />
+    <Channel ID="HardwareVariant" Description="Hardware variant" Ext="/INFO" Address="12" Direction="IN" Type="UINT" Sig_St_Uint="1" />
+    <Channel ID="FirmwareVersion" Description="Firmware version" Ext="/INFO" Address="14" Direction="IN" Type="UINT" Sig_St_Uint="1" />
+    <Channel ID="AnalogOutput01" Description="Analog output, 0-10 VDC" Address="6" Direction="OUT" Type="INT" Sig_Ana_0V_p10V="1" />
+    <Channel ID="AnalogOutput02" Description="Analog output, 0-10 VDC" Address="10" Direction="OUT" Type="INT" Sig_Ana_0V_p10V="1" />
+    <Channel ID="AnalogOutput03" Description="Analog output, 0-10 VDC" Address="14" Direction="OUT" Type="INT" Sig_Ana_0V_p10V="1" />
+    <Channel ID="AnalogOutput04" Description="Analog output, 0-10 VDC" Address="18" Direction="OUT" Type="INT" Sig_Ana_0V_p10V="1" />
+    <Channel ID="OutputEnable01" Description="Enable analog output" Address="2" BitOffset="0" Direction="OUT" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="OutputEnable02" Description="Enable analog output" Address="2" BitOffset="1" Direction="OUT" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="OutputEnable03" Description="Enable analog output" Address="2" BitOffset="2" Direction="OUT" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="OutputEnable04" Description="Enable analog output" Address="2" BitOffset="3" Direction="OUT" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="BusModuleId" Description="Module ID of bus module" FromVersion="A4.81" Ext="/INFO" Address="0x80000180" Direction="IN" Type="UINT" Sig_St_Uint="1" Diagnose="/DIAG" />
+    <Channel ID="ModeOfOperation" Description="Status of module" FromVersion="A4.81" Ext="/INFO" Address="0x80000181" Direction="IN" Type="USINT" Sig_St_Usint="1" Diagnose="/DIAG" />
+    <Channel ID="ModeOfOperationChangeTime" Description="Time of last change of channel ModeOfOperation" FromVersion="A4.81" Ext="/INFO" Address="0xC0000181" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfResets" Description="Number of resets of the station" FromVersion="A4.81" Ext="/INFO" Address="0x80000182" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfResetsChangeTime" Description="Time of last change of channel NrOfResets" FromVersion="A4.81" Ext="/INFO" Address="0xC0000182" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfInits" Description="Number of inits of the station" FromVersion="A4.81" Ext="/INFO" Address="0x80000183" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfInitsChangeTime" Description="Time of last change of channel NrOfInits" FromVersion="A4.81" Ext="/INFO" Address="0xC0000183" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfFwUpdates" Description="Number of FW updates of the station" FromVersion="A4.81" Ext="/INFO" Address="0x80000184" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfFwUpdatesChangeTime" Description="Time of last change of channel NrOfFwUpdates" FromVersion="A4.81" Ext="/INFO" Address="0xC0000184" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleNoComm" Description="Number of missing answers from IO processor on IO module" FromVersion="A4.81" Ext="/INFO" Address="0x80000185" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleNoCommChangeTime" Description="Time of last change of channel ModuleNoComm" FromVersion="A4.81" Ext="/INFO" Address="0xC0000185" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleCommError" Description="Number of communication errors to IO processor on IO module" FromVersion="A4.81" Ext="/INFO" Address="0x80000186" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleCommErrorChangeTime" Description="Time of last change of channel ModuleCommError" FromVersion="A4.81" Ext="/INFO" Address="0xC0000186" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+  </Module>
+  <Module ID="IF6.ST2" Hardware="X90AT910.04-00" HardwareModuleName="X90AT910.04-00" ModuleID="5" Simulatable="true">
+    <Channel ID="ModuleOk" Description="Module status (1 = module present)" Ext="/OK" Address="0" Direction="IN" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="SerialNumber" Description="Serial number" Ext="/INFO" Address="4" Direction="IN" Type="UDINT" Sig_St_Udint="1" />
+    <Channel ID="ModuleID" Description="Module ID" Ext="/INFO" Address="10" Direction="IN" Type="UINT" Sig_St_Uint="1" />
+    <Channel ID="HardwareVariant" Description="Hardware variant" Ext="/INFO" Address="12" Direction="IN" Type="UINT" Sig_St_Uint="1" />
+    <Channel ID="FirmwareVersion" Description="Firmware version" Ext="/INFO" Address="14" Direction="IN" Type="UINT" Sig_St_Uint="1" />
+    <Channel ID="SupplyVoltage01" Description="Supply voltage" Address="1538" Direction="IN" Type="UINT" />
+    <Channel ID="Temperature" Description="Mddule temperature" Address="1542" Direction="IN" Type="INT" />
+    <Channel ID="AnalogInput01" Description="Analog measurement : 0-32 VDC, 12 bit" Address="6" Direction="IN" Type="INT" Sig_Ana_0V_p32V="1" />
+    <Channel ID="OutOfRangeAnalogInput01" Description="Value out of range" Address="37" BitOffset="0" Direction="IN" Type="BOOL" />
+    <Channel ID="UnderflowAnalogInput01" Description="Lower limit reached" Address="39" BitOffset="0" Direction="IN" Type="BOOL" />
+    <Channel ID="OverflowAnalogInput01" Description="Upper limit reached" Address="41" BitOffset="0" Direction="IN" Type="BOOL" />
+    <Channel ID="AnalogInput02" Description="Analog measurement : 0-32 VDC, 12 bit" Address="10" Direction="IN" Type="INT" Sig_Ana_0V_p32V="1" />
+    <Channel ID="OutOfRangeAnalogInput02" Description="Value out of range" Address="37" BitOffset="1" Direction="IN" Type="BOOL" />
+    <Channel ID="UnderflowAnalogInput02" Description="Lower limit reached" Address="39" BitOffset="1" Direction="IN" Type="BOOL" />
+    <Channel ID="OverflowAnalogInput02" Description="Upper limit reached" Address="41" BitOffset="1" Direction="IN" Type="BOOL" />
+    <Channel ID="AnalogInput03" Description="Analog measurement : 0-32 VDC, 12 bit" Address="14" Direction="IN" Type="INT" Sig_Ana_0V_p32V="1" />
+    <Channel ID="OutOfRangeAnalogInput03" Description="Value out of range" Address="37" BitOffset="2" Direction="IN" Type="BOOL" />
+    <Channel ID="UnderflowAnalogInput03" Description="Lower limit reached" Address="39" BitOffset="2" Direction="IN" Type="BOOL" />
+    <Channel ID="OverflowAnalogInput03" Description="Upper limit reached" Address="41" BitOffset="2" Direction="IN" Type="BOOL" />
+    <Channel ID="AnalogInput04" Description="Analog measurement : 0-32 VDC, 12 bit" Address="18" Direction="IN" Type="INT" Sig_Ana_0V_p32V="1" />
+    <Channel ID="OutOfRangeAnalogInput04" Description="Value out of range" Address="37" BitOffset="3" Direction="IN" Type="BOOL" />
+    <Channel ID="UnderflowAnalogInput04" Description="Lower limit reached" Address="39" BitOffset="3" Direction="IN" Type="BOOL" />
+    <Channel ID="OverflowAnalogInput04" Description="Upper limit reached" Address="41" BitOffset="3" Direction="IN" Type="BOOL" />
+    <Channel ID="BusModuleId" Description="Module ID of bus module" FromVersion="A4.81" Ext="/INFO" Address="0x80000180" Direction="IN" Type="UINT" Sig_St_Uint="1" Diagnose="/DIAG" />
+    <Channel ID="ModeOfOperation" Description="Status of module" FromVersion="A4.81" Ext="/INFO" Address="0x80000181" Direction="IN" Type="USINT" Sig_St_Usint="1" Diagnose="/DIAG" />
+    <Channel ID="ModeOfOperationChangeTime" Description="Time of last change of channel ModeOfOperation" FromVersion="A4.81" Ext="/INFO" Address="0xC0000181" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfResets" Description="Number of resets of the station" FromVersion="A4.81" Ext="/INFO" Address="0x80000182" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfResetsChangeTime" Description="Time of last change of channel NrOfResets" FromVersion="A4.81" Ext="/INFO" Address="0xC0000182" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfInits" Description="Number of inits of the station" FromVersion="A4.81" Ext="/INFO" Address="0x80000183" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfInitsChangeTime" Description="Time of last change of channel NrOfInits" FromVersion="A4.81" Ext="/INFO" Address="0xC0000183" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfFwUpdates" Description="Number of FW updates of the station" FromVersion="A4.81" Ext="/INFO" Address="0x80000184" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfFwUpdatesChangeTime" Description="Time of last change of channel NrOfFwUpdates" FromVersion="A4.81" Ext="/INFO" Address="0xC0000184" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleNoComm" Description="Number of missing answers from IO processor on IO module" FromVersion="A4.81" Ext="/INFO" Address="0x80000185" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleNoCommChangeTime" Description="Time of last change of channel ModuleNoComm" FromVersion="A4.81" Ext="/INFO" Address="0xC0000185" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleCommError" Description="Number of communication errors to IO processor on IO module" FromVersion="A4.81" Ext="/INFO" Address="0x80000186" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleCommErrorChangeTime" Description="Time of last change of channel ModuleCommError" FromVersion="A4.81" Ext="/INFO" Address="0xC0000186" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+  </Module>
+  <Module ID="IF6.ST3" Hardware="X90AO410.08-00" HardwareModuleName="X90AO410.08-00" ModuleID="3" Simulatable="true">
+    <Channel ID="ModuleOk" Description="Module status (1 = module present)" Ext="/OK" Address="0" Direction="IN" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="SerialNumber" Description="Serial number" Ext="/INFO" Address="4" Direction="IN" Type="UDINT" Sig_St_Udint="1" />
+    <Channel ID="ModuleID" Description="Module ID" Ext="/INFO" Address="10" Direction="IN" Type="UINT" Sig_St_Uint="1" />
+    <Channel ID="HardwareVariant" Description="Hardware variant" Ext="/INFO" Address="12" Direction="IN" Type="UINT" Sig_St_Uint="1" />
+    <Channel ID="FirmwareVersion" Description="Firmware version" Ext="/INFO" Address="14" Direction="IN" Type="UINT" Sig_St_Uint="1" />
+    <Channel ID="AnalogOutput01" Description="Analog output, 0-10 VDC" Address="6" Direction="OUT" Type="INT" Sig_Ana_0V_p10V="1" />
+    <Channel ID="AnalogOutput02" Description="Analog output, 0-10 VDC" Address="10" Direction="OUT" Type="INT" Sig_Ana_0V_p10V="1" />
+    <Channel ID="AnalogOutput03" Description="Analog output, 0-10 VDC" Address="14" Direction="OUT" Type="INT" Sig_Ana_0V_p10V="1" />
+    <Channel ID="AnalogOutput04" Description="Analog output, 0-10 VDC" Address="18" Direction="OUT" Type="INT" Sig_Ana_0V_p10V="1" />
+    <Channel ID="AnalogOutput05" Description="Analog output, 0-10 VDC" Address="22" Direction="OUT" Type="INT" Sig_Ana_0V_p10V="1" />
+    <Channel ID="AnalogOutput06" Description="Analog output, 0-10 VDC" Address="26" Direction="OUT" Type="INT" Sig_Ana_0V_p10V="1" />
+    <Channel ID="AnalogOutput07" Description="Analog output, 0-10 VDC" Address="30" Direction="OUT" Type="INT" Sig_Ana_0V_p10V="1" />
+    <Channel ID="AnalogOutput08" Description="Analog output, 0-10 VDC" Address="34" Direction="OUT" Type="INT" Sig_Ana_0V_p10V="1" />
+    <Channel ID="OutputEnable01" Description="Enable analog output" Address="2" BitOffset="0" Direction="OUT" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="OutputEnable02" Description="Enable analog output" Address="2" BitOffset="1" Direction="OUT" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="OutputEnable03" Description="Enable analog output" Address="2" BitOffset="2" Direction="OUT" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="OutputEnable04" Description="Enable analog output" Address="2" BitOffset="3" Direction="OUT" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="OutputEnable05" Description="Enable analog output" Address="2" BitOffset="4" Direction="OUT" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="OutputEnable06" Description="Enable analog output" Address="2" BitOffset="5" Direction="OUT" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="OutputEnable07" Description="Enable analog output" Address="2" BitOffset="6" Direction="OUT" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="OutputEnable08" Description="Enable analog output" Address="2" BitOffset="7" Direction="OUT" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="BusModuleId" Description="Module ID of bus module" FromVersion="A4.81" Ext="/INFO" Address="0x80000180" Direction="IN" Type="UINT" Sig_St_Uint="1" Diagnose="/DIAG" />
+    <Channel ID="ModeOfOperation" Description="Status of module" FromVersion="A4.81" Ext="/INFO" Address="0x80000181" Direction="IN" Type="USINT" Sig_St_Usint="1" Diagnose="/DIAG" />
+    <Channel ID="ModeOfOperationChangeTime" Description="Time of last change of channel ModeOfOperation" FromVersion="A4.81" Ext="/INFO" Address="0xC0000181" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfResets" Description="Number of resets of the station" FromVersion="A4.81" Ext="/INFO" Address="0x80000182" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfResetsChangeTime" Description="Time of last change of channel NrOfResets" FromVersion="A4.81" Ext="/INFO" Address="0xC0000182" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfInits" Description="Number of inits of the station" FromVersion="A4.81" Ext="/INFO" Address="0x80000183" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfInitsChangeTime" Description="Time of last change of channel NrOfInits" FromVersion="A4.81" Ext="/INFO" Address="0xC0000183" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfFwUpdates" Description="Number of FW updates of the station" FromVersion="A4.81" Ext="/INFO" Address="0x80000184" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfFwUpdatesChangeTime" Description="Time of last change of channel NrOfFwUpdates" FromVersion="A4.81" Ext="/INFO" Address="0xC0000184" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleNoComm" Description="Number of missing answers from IO processor on IO module" FromVersion="A4.81" Ext="/INFO" Address="0x80000185" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleNoCommChangeTime" Description="Time of last change of channel ModuleNoComm" FromVersion="A4.81" Ext="/INFO" Address="0xC0000185" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleCommError" Description="Number of communication errors to IO processor on IO module" FromVersion="A4.81" Ext="/INFO" Address="0x80000186" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleCommErrorChangeTime" Description="Time of last change of channel ModuleCommError" FromVersion="A4.81" Ext="/INFO" Address="0xC0000186" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+  </Module>
+  <Module ID="IF6.ST4" Hardware="X90RO440.05-00" HardwareModuleName="X90RO440.05-00" ModuleID="21" Simulatable="true">
+    <Channel ID="ModuleOk" Description="Module status (1 = module present)" Ext="/OK" Address="0" Direction="IN" Type="BOOL" Sig_St_Bool="1" />
+    <Channel ID="SerialNumber" Description="Serial number" Ext="/INFO" Address="4" Direction="IN" Type="UDINT" Sig_St_Udint="1" />
+    <Channel ID="ModuleID" Description="Module ID" Ext="/INFO" Address="10" Direction="IN" Type="UINT" Sig_St_Uint="1" />
+    <Channel ID="HardwareVariant" Description="Hardware variant" Ext="/INFO" Address="12" Direction="IN" Type="UINT" Sig_St_Uint="1" />
+    <Channel ID="FirmwareVersion" Description="Firmware version" Ext="/INFO" Address="14" Direction="IN" Type="UINT" Sig_St_Uint="1" />
+    <Channel ID="Temperature" Description="Module temperature" Address="1" Direction="IN" Type="INT" />
+    <Channel ID="DigitalOutput01" Description="Relay, 32 VDC / 2 A, N.O." Address="1" BitOffset="0" Direction="OUT" Type="BOOL" />
+    <Channel ID="DigitalOutput02" Description="Relay, 32 VDC / 2 A, N.O." Address="1" BitOffset="1" Direction="OUT" Type="BOOL" />
+    <Channel ID="DigitalOutput03" Description="Relay, 32 VDC / 2 A, N.O." Address="1" BitOffset="2" Direction="OUT" Type="BOOL" />
+    <Channel ID="DigitalOutput04" Description="Relay, 32 VDC / 2 A, N.O." Address="1" BitOffset="3" Direction="OUT" Type="BOOL" />
+    <Channel ID="DigitalOutput05" Description="Relay, 32 VDC / 2 A, N.O." Address="1" BitOffset="4" Direction="OUT" Type="BOOL" />
+    <Channel ID="BusModuleId" Description="Module ID of bus module" FromVersion="A4.81" Ext="/INFO" Address="0x80000180" Direction="IN" Type="UINT" Sig_St_Uint="1" Diagnose="/DIAG" />
+    <Channel ID="ModeOfOperation" Description="Status of module" FromVersion="A4.81" Ext="/INFO" Address="0x80000181" Direction="IN" Type="USINT" Sig_St_Usint="1" Diagnose="/DIAG" />
+    <Channel ID="ModeOfOperationChangeTime" Description="Time of last change of channel ModeOfOperation" FromVersion="A4.81" Ext="/INFO" Address="0xC0000181" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfResets" Description="Number of resets of the station" FromVersion="A4.81" Ext="/INFO" Address="0x80000182" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfResetsChangeTime" Description="Time of last change of channel NrOfResets" FromVersion="A4.81" Ext="/INFO" Address="0xC0000182" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfInits" Description="Number of inits of the station" FromVersion="A4.81" Ext="/INFO" Address="0x80000183" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfInitsChangeTime" Description="Time of last change of channel NrOfInits" FromVersion="A4.81" Ext="/INFO" Address="0xC0000183" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfFwUpdates" Description="Number of FW updates of the station" FromVersion="A4.81" Ext="/INFO" Address="0x80000184" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="NrOfFwUpdatesChangeTime" Description="Time of last change of channel NrOfFwUpdates" FromVersion="A4.81" Ext="/INFO" Address="0xC0000184" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleNoComm" Description="Number of missing answers from IO processor on IO module" FromVersion="A4.81" Ext="/INFO" Address="0x80000185" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleNoCommChangeTime" Description="Time of last change of channel ModuleNoComm" FromVersion="A4.81" Ext="/INFO" Address="0xC0000185" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleCommError" Description="Number of communication errors to IO processor on IO module" FromVersion="A4.81" Ext="/INFO" Address="0x80000186" Direction="IN" Type="DINT" Sig_St_Dint="1" Diagnose="/DIAG" />
+    <Channel ID="ModuleCommErrorChangeTime" Description="Time of last change of channel ModuleCommError" FromVersion="A4.81" Ext="/INFO" Address="0xC0000186" Direction="IN" Type="DATE_AND_TIME" Sig_St_Dt="1" Diagnose="/DIAG" />
+  </Module>
+</ChannelConfiguration>
